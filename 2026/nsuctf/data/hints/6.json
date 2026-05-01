@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "data": {
+    "title": "hint 1",
+    "cost": 0,
+    "challenge_id": 20,
+    "content": "Apa offline na, program er nijer ekta secret language ase.",
+    "challenge": 20,
+    "html": "<p>Apa offline na, program er nijer ekta secret language ase.</p>\n",
+    "id": 6,
+    "type": "standard"
+  }
+}

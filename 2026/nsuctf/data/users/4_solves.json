@@ -1,0 +1,280 @@
+{
+  "success": true,
+  "data": [
+    {
+      "user": {
+        "id": 4,
+        "name": "Copperfield"
+      },
+      "type": "correct",
+      "challenge_id": 20,
+      "team": null,
+      "id": 744,
+      "challenge": {
+        "id": 20,
+        "value": 350,
+        "name": "Apa offline",
+        "category": "Reverse Engineering"
+      },
+      "date": "2026-05-01T14:11:31.055431+00:00"
+    },
+    {
+      "user": {
+        "id": 4,
+        "name": "Copperfield"
+      },
+      "type": "correct",
+      "challenge_id": 8,
+      "team": null,
+      "id": 602,
+      "challenge": {
+        "id": 8,
+        "value": 400,
+        "name": "The Half-Blood Relation",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T13:20:49.602883+00:00"
+    },
+    {
+      "user": {
+        "id": 4,
+        "name": "Copperfield"
+      },
+      "type": "correct",
+      "challenge_id": 23,
+      "team": null,
+      "id": 596,
+      "challenge": {
+        "id": 23,
+        "value": 100,
+        "name": "Where?",
+        "category": "OSINT"
+      },
+      "date": "2026-05-01T13:19:14.153970+00:00"
+    },
+    {
+      "user": {
+        "id": 4,
+        "name": "Copperfield"
+      },
+      "type": "correct",
+      "challenge_id": 6,
+      "team": null,
+      "id": 562,
+      "challenge": {
+        "id": 6,
+        "value": 200,
+        "name": "The Twin Wands",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T13:07:29.703751+00:00"
+    },
+    {
+      "user": {
+        "id": 4,
+        "name": "Copperfield"
+      },
+      "type": "correct",
+      "challenge_id": 11,
+      "team": null,
+      "id": 555,
+      "challenge": {
+        "id": 11,
+        "value": 120,
+        "name": "Admin",
+        "category": "Web hacking"
+      },
+      "date": "2026-05-01T13:02:14.344504+00:00"
+    },
+    {
+      "user": {
+        "id": 4,
+        "name": "Copperfield"
+      },
+      "type": "correct",
+      "challenge_id": 15,
+      "team": null,
+      "id": 521,
+      "challenge": {
+        "id": 15,
+        "value": 170,
+        "name": "Again Archive!",
+        "category": "Web hacking"
+      },
+      "date": "2026-05-01T12:37:26.360388+00:00"
+    },
+    {
+      "user": {
+        "id": 4,
+        "name": "Copperfield"
+      },
+      "type": "correct",
+      "challenge_id": 18,
+      "team": null,
+      "id": 323,
+      "challenge": {
+        "id": 18,
+        "value": 100,
+        "name": "Apa\u2019s Last Slogan",
+        "category": "Reverse Engineering"
+      },
+      "date": "2026-05-01T11:31:09.222756+00:00"
+    },
+    {
+      "user": {
+        "id": 4,
+        "name": "Copperfield"
+      },
+      "type": "correct",
+      "challenge_id": 14,
+      "team": null,
+      "id": 321,
+      "challenge": {
+        "id": 14,
+        "value": 70,
+        "name": "First Spell",
+        "category": "Reverse Engineering"
+      },
+      "date": "2026-05-01T11:30:47.923352+00:00"
+    },
+    {
+      "user": {
+        "id": 4,
+        "name": "Copperfield"
+      },
+      "type": "correct",
+      "challenge_id": 13,
+      "team": null,
+      "id": 229,
+      "challenge": {
+        "id": 13,
+        "value": 50,
+        "name": "Sharkk",
+        "category": "Networking"
+      },
+      "date": "2026-05-01T11:01:56.774367+00:00"
+    },
+    {
+      "user": {
+        "id": 4,
+        "name": "Copperfield"
+      },
+      "type": "correct",
+      "challenge_id": 9,
+      "team": null,
+      "id": 223,
+      "challenge": {
+        "id": 9,
+        "value": 150,
+        "name": "Courage",
+        "category": "OSINT"
+      },
+      "date": "2026-05-01T10:59:28.410062+00:00"
+    },
+    {
+      "user": {
+        "id": 4,
+        "name": "Copperfield"
+      },
+      "type": "correct",
+      "challenge_id": 10,
+      "team": null,
+      "id": 221,
+      "challenge": {
+        "id": 10,
+        "value": 200,
+        "name": "Echoes of the Leaf",
+        "category": "OSINT"
+      },
+      "date": "2026-05-01T10:57:55.403547+00:00"
+    },
+    {
+      "user": {
+        "id": 4,
+        "name": "Copperfield"
+      },
+      "type": "correct",
+      "challenge_id": 2,
+      "team": null,
+      "id": 185,
+      "challenge": {
+        "id": 2,
+        "value": 80,
+        "name": "The Ravenclaw Keyword",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T10:50:47.038749+00:00"
+    },
+    {
+      "user": {
+        "id": 4,
+        "name": "Copperfield"
+      },
+      "type": "correct",
+      "challenge_id": 4,
+      "team": null,
+      "id": 55,
+      "challenge": {
+        "id": 4,
+        "value": 70,
+        "name": "Owl Post Delay",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T10:28:48.637359+00:00"
+    },
+    {
+      "user": {
+        "id": 4,
+        "name": "Copperfield"
+      },
+      "type": "correct",
+      "challenge_id": 3,
+      "team": null,
+      "id": 31,
+      "challenge": {
+        "id": 3,
+        "value": 60,
+        "name": "Library Echo",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T10:25:33.601369+00:00"
+    },
+    {
+      "user": {
+        "id": 4,
+        "name": "Copperfield"
+      },
+      "type": "correct",
+      "challenge_id": 7,
+      "team": null,
+      "id": 27,
+      "challenge": {
+        "id": 7,
+        "value": 150,
+        "name": "View from the room",
+        "category": "OSINT"
+      },
+      "date": "2026-05-01T10:24:43.292551+00:00"
+    },
+    {
+      "user": {
+        "id": 4,
+        "name": "Copperfield"
+      },
+      "type": "correct",
+      "challenge_id": 1,
+      "team": null,
+      "id": 13,
+      "challenge": {
+        "id": 1,
+        "value": 20,
+        "name": "Starting...",
+        "category": "Warm Up"
+      },
+      "date": "2026-05-01T10:21:44.376708+00:00"
+    }
+  ],
+  "meta": {
+    "count": 16
+  }
+}

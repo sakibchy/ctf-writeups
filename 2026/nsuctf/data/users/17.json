@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "data": {
+    "bracket_id": null,
+    "affiliation": null,
+    "oauth_id": null,
+    "fields": [
+      {
+        "field_id": 1,
+        "value": "+8801304047624",
+        "name": "Mobile Number",
+        "type": "text",
+        "description": ""
+      }
+    ],
+    "name": "Riadh",
+    "team_id": null,
+    "website": null,
+    "id": 17,
+    "country": null,
+    "place": "16th",
+    "score": 775
+  }
+}

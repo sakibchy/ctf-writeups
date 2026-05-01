@@ -1,0 +1,263 @@
+{
+  "success": true,
+  "data": [
+    {
+      "user": {
+        "id": 7,
+        "name": "Rishat"
+      },
+      "type": "correct",
+      "challenge_id": 21,
+      "team": null,
+      "id": 874,
+      "challenge": {
+        "id": 21,
+        "value": 250,
+        "name": "Apa Return Permit",
+        "category": "Reverse Engineering"
+      },
+      "date": "2026-05-01T15:29:51.273896+00:00"
+    },
+    {
+      "user": {
+        "id": 7,
+        "name": "Rishat"
+      },
+      "type": "correct",
+      "challenge_id": 20,
+      "team": null,
+      "id": 868,
+      "challenge": {
+        "id": 20,
+        "value": 350,
+        "name": "Apa offline",
+        "category": "Reverse Engineering"
+      },
+      "date": "2026-05-01T15:27:27.353360+00:00"
+    },
+    {
+      "user": {
+        "id": 7,
+        "name": "Rishat"
+      },
+      "type": "correct",
+      "challenge_id": 23,
+      "team": null,
+      "id": 605,
+      "challenge": {
+        "id": 23,
+        "value": 100,
+        "name": "Where?",
+        "category": "OSINT"
+      },
+      "date": "2026-05-01T13:21:08.503974+00:00"
+    },
+    {
+      "user": {
+        "id": 7,
+        "name": "Rishat"
+      },
+      "type": "correct",
+      "challenge_id": 8,
+      "team": null,
+      "id": 585,
+      "challenge": {
+        "id": 8,
+        "value": 400,
+        "name": "The Half-Blood Relation",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T13:16:18.921924+00:00"
+    },
+    {
+      "user": {
+        "id": 7,
+        "name": "Rishat"
+      },
+      "type": "correct",
+      "challenge_id": 1,
+      "team": null,
+      "id": 576,
+      "challenge": {
+        "id": 1,
+        "value": 20,
+        "name": "Starting...",
+        "category": "Warm Up"
+      },
+      "date": "2026-05-01T13:14:00.764349+00:00"
+    },
+    {
+      "user": {
+        "id": 7,
+        "name": "Rishat"
+      },
+      "type": "correct",
+      "challenge_id": 11,
+      "team": null,
+      "id": 540,
+      "challenge": {
+        "id": 11,
+        "value": 120,
+        "name": "Admin",
+        "category": "Web hacking"
+      },
+      "date": "2026-05-01T12:44:09.728768+00:00"
+    },
+    {
+      "user": {
+        "id": 7,
+        "name": "Rishat"
+      },
+      "type": "correct",
+      "challenge_id": 6,
+      "team": null,
+      "id": 523,
+      "challenge": {
+        "id": 6,
+        "value": 200,
+        "name": "The Twin Wands",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T12:39:33.535434+00:00"
+    },
+    {
+      "user": {
+        "id": 7,
+        "name": "Rishat"
+      },
+      "type": "correct",
+      "challenge_id": 2,
+      "team": null,
+      "id": 477,
+      "challenge": {
+        "id": 2,
+        "value": 80,
+        "name": "The Ravenclaw Keyword",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T12:25:35.210779+00:00"
+    },
+    {
+      "user": {
+        "id": 7,
+        "name": "Rishat"
+      },
+      "type": "correct",
+      "challenge_id": 4,
+      "team": null,
+      "id": 468,
+      "challenge": {
+        "id": 4,
+        "value": 70,
+        "name": "Owl Post Delay",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T12:23:51.617416+00:00"
+    },
+    {
+      "user": {
+        "id": 7,
+        "name": "Rishat"
+      },
+      "type": "correct",
+      "challenge_id": 3,
+      "team": null,
+      "id": 460,
+      "challenge": {
+        "id": 3,
+        "value": 60,
+        "name": "Library Echo",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T12:22:42.060748+00:00"
+    },
+    {
+      "user": {
+        "id": 7,
+        "name": "Rishat"
+      },
+      "type": "correct",
+      "challenge_id": 10,
+      "team": null,
+      "id": 448,
+      "challenge": {
+        "id": 10,
+        "value": 200,
+        "name": "Echoes of the Leaf",
+        "category": "OSINT"
+      },
+      "date": "2026-05-01T12:20:09.484275+00:00"
+    },
+    {
+      "user": {
+        "id": 7,
+        "name": "Rishat"
+      },
+      "type": "correct",
+      "challenge_id": 9,
+      "team": null,
+      "id": 357,
+      "challenge": {
+        "id": 9,
+        "value": 150,
+        "name": "Courage",
+        "category": "OSINT"
+      },
+      "date": "2026-05-01T11:44:36.532348+00:00"
+    },
+    {
+      "user": {
+        "id": 7,
+        "name": "Rishat"
+      },
+      "type": "correct",
+      "challenge_id": 18,
+      "team": null,
+      "id": 327,
+      "challenge": {
+        "id": 18,
+        "value": 100,
+        "name": "Apa\u2019s Last Slogan",
+        "category": "Reverse Engineering"
+      },
+      "date": "2026-05-01T11:32:55.152982+00:00"
+    },
+    {
+      "user": {
+        "id": 7,
+        "name": "Rishat"
+      },
+      "type": "correct",
+      "challenge_id": 13,
+      "team": null,
+      "id": 247,
+      "challenge": {
+        "id": 13,
+        "value": 50,
+        "name": "Sharkk",
+        "category": "Networking"
+      },
+      "date": "2026-05-01T11:06:03.329073+00:00"
+    },
+    {
+      "user": {
+        "id": 7,
+        "name": "Rishat"
+      },
+      "type": "correct",
+      "challenge_id": 14,
+      "team": null,
+      "id": 220,
+      "challenge": {
+        "id": 14,
+        "value": 70,
+        "name": "First Spell",
+        "category": "Reverse Engineering"
+      },
+      "date": "2026-05-01T10:57:40.599472+00:00"
+    }
+  ],
+  "meta": {
+    "count": 15
+  }
+}

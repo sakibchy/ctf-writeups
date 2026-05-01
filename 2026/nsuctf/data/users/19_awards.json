@@ -1,0 +1,60 @@
+{
+  "success": true,
+  "data": [
+    {
+      "date": "2026-05-01T15:05:17.149906+00:00",
+      "id": 64,
+      "icon": null,
+      "category": "hints",
+      "user": 19,
+      "value": 0,
+      "name": "Hint 15",
+      "team_id": null,
+      "team": null,
+      "user_id": 19,
+      "description": "Hint for Mischief Managed"
+    },
+    {
+      "date": "2026-05-01T13:46:10.424931+00:00",
+      "id": 32,
+      "icon": null,
+      "category": "hints",
+      "user": 19,
+      "value": -15,
+      "name": "Hint 1",
+      "team_id": null,
+      "team": null,
+      "user_id": 19,
+      "description": "Hint for The Half-Blood Relation"
+    },
+    {
+      "date": "2026-05-01T12:39:47.782513+00:00",
+      "id": 17,
+      "icon": null,
+      "category": "hints",
+      "user": 19,
+      "value": 0,
+      "name": "Hint 5",
+      "team_id": null,
+      "team": null,
+      "user_id": 19,
+      "description": "Hint for Mischief Managed"
+    },
+    {
+      "date": "2026-05-01T12:39:38.019423+00:00",
+      "id": 16,
+      "icon": null,
+      "category": "hints",
+      "user": 19,
+      "value": 0,
+      "name": "Hint 4",
+      "team_id": null,
+      "team": null,
+      "user_id": 19,
+      "description": "Hint for Mischief Managed"
+    }
+  ],
+  "meta": {
+    "count": 4
+  }
+}

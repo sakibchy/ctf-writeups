@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "data": {
+    "bracket_id": null,
+    "affiliation": "NSU",
+    "oauth_id": null,
+    "fields": [
+      {
+        "field_id": 1,
+        "value": "01325726668",
+        "name": "Mobile Number",
+        "type": "text",
+        "description": ""
+      }
+    ],
+    "name": "raf66",
+    "team_id": null,
+    "website": null,
+    "id": 2,
+    "country": null,
+    "place": "2nd",
+    "score": 2290
+  }
+}

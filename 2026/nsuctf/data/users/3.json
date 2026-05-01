@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "data": {
+    "bracket_id": null,
+    "affiliation": "North South University ",
+    "oauth_id": null,
+    "fields": [
+      {
+        "field_id": 1,
+        "value": "01718133801",
+        "name": "Mobile Number",
+        "type": "text",
+        "description": ""
+      }
+    ],
+    "name": "Basit03",
+    "team_id": null,
+    "website": null,
+    "id": 3,
+    "country": "BD",
+    "place": "7th",
+    "score": 1770
+  }
+}

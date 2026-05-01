@@ -1,0 +1,60 @@
+{
+  "success": true,
+  "data": [
+    {
+      "date": "2026-05-01T14:09:00.007183+00:00",
+      "id": 44,
+      "icon": null,
+      "category": "hints",
+      "user": 7,
+      "value": 0,
+      "name": "Hint 6",
+      "team_id": null,
+      "team": null,
+      "user_id": 7,
+      "description": "Hint for Apa offline"
+    },
+    {
+      "date": "2026-05-01T13:53:19.381372+00:00",
+      "id": 34,
+      "icon": null,
+      "category": "hints",
+      "user": 7,
+      "value": 0,
+      "name": "Hint 10",
+      "team_id": null,
+      "team": null,
+      "user_id": 7,
+      "description": "Hint for Apa Return Permit"
+    },
+    {
+      "date": "2026-05-01T13:37:00.678874+00:00",
+      "id": 30,
+      "icon": null,
+      "category": "hints",
+      "user": 7,
+      "value": -15,
+      "name": "Hint 14",
+      "team_id": null,
+      "team": null,
+      "user_id": 7,
+      "description": "Hint for Secret Rasta"
+    },
+    {
+      "date": "2026-05-01T12:10:00.353487+00:00",
+      "id": 1,
+      "icon": null,
+      "category": "hints",
+      "user": 7,
+      "value": -5,
+      "name": "Hint 2",
+      "team_id": null,
+      "team": null,
+      "user_id": 7,
+      "description": "Hint for Apa\u2019r Bideshi Barta"
+    }
+  ],
+  "meta": {
+    "count": 4
+  }
+}

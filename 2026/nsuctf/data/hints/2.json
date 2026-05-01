@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "data": {
+    "title": "hint 1",
+    "cost": 5,
+    "challenge_id": 19,
+    "content": "Apa'r message ta binary er moddhei ache, but normal vabe pora jacche na.",
+    "challenge": 19,
+    "html": "<p>Apa'r message ta binary er moddhei ache, but normal vabe pora jacche na.</p>\n",
+    "id": 2,
+    "type": "standard"
+  }
+}

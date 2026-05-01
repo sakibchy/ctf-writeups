@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "data": {
+    "bracket_id": null,
+    "affiliation": null,
+    "oauth_id": null,
+    "fields": [
+      {
+        "field_id": 1,
+        "value": "01934477532",
+        "name": "Mobile Number",
+        "type": "text",
+        "description": ""
+      }
+    ],
+    "name": "FATNAZ",
+    "team_id": null,
+    "website": null,
+    "id": 18,
+    "country": null,
+    "place": "10th",
+    "score": 1630
+  }
+}

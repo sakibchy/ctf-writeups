@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "data": {
+    "title": "hint 2",
+    "cost": 0,
+    "challenge_id": 5,
+    "content": "The beginning of every NSU secret may help you hear the repeating charm.",
+    "challenge": 5,
+    "html": "<p>The beginning of every NSU secret may help you hear the repeating charm.</p>\n",
+    "id": 5,
+    "type": "standard"
+  }
+}

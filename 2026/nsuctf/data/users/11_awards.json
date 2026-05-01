@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "data": [
+    {
+      "date": "2026-05-01T15:00:37.035956+00:00",
+      "id": 60,
+      "icon": null,
+      "category": "hints",
+      "user": 11,
+      "value": -5,
+      "name": "Hint 16",
+      "team_id": null,
+      "team": null,
+      "user_id": 11,
+      "description": "Hint for Legacy Whispers"
+    }
+  ],
+  "meta": {
+    "count": 1
+  }
+}

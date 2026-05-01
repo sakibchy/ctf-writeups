@@ -1,0 +1,263 @@
+{
+  "success": true,
+  "data": [
+    {
+      "user": {
+        "id": 11,
+        "name": "Toha764"
+      },
+      "type": "correct",
+      "challenge_id": 15,
+      "team": null,
+      "id": 746,
+      "challenge": {
+        "id": 15,
+        "value": 170,
+        "name": "Again Archive!",
+        "category": "Web hacking"
+      },
+      "date": "2026-05-01T14:13:06.419910+00:00"
+    },
+    {
+      "user": {
+        "id": 11,
+        "name": "Toha764"
+      },
+      "type": "correct",
+      "challenge_id": 8,
+      "team": null,
+      "id": 707,
+      "challenge": {
+        "id": 8,
+        "value": 400,
+        "name": "The Half-Blood Relation",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T13:55:23.748745+00:00"
+    },
+    {
+      "user": {
+        "id": 11,
+        "name": "Toha764"
+      },
+      "type": "correct",
+      "challenge_id": 11,
+      "team": null,
+      "id": 668,
+      "challenge": {
+        "id": 11,
+        "value": 120,
+        "name": "Admin",
+        "category": "Web hacking"
+      },
+      "date": "2026-05-01T13:45:13.952363+00:00"
+    },
+    {
+      "user": {
+        "id": 11,
+        "name": "Toha764"
+      },
+      "type": "correct",
+      "challenge_id": 23,
+      "team": null,
+      "id": 641,
+      "challenge": {
+        "id": 23,
+        "value": 100,
+        "name": "Where?",
+        "category": "OSINT"
+      },
+      "date": "2026-05-01T13:33:21.329649+00:00"
+    },
+    {
+      "user": {
+        "id": 11,
+        "name": "Toha764"
+      },
+      "type": "correct",
+      "challenge_id": 18,
+      "team": null,
+      "id": 637,
+      "challenge": {
+        "id": 18,
+        "value": 100,
+        "name": "Apa\u2019s Last Slogan",
+        "category": "Reverse Engineering"
+      },
+      "date": "2026-05-01T13:31:46.956769+00:00"
+    },
+    {
+      "user": {
+        "id": 11,
+        "name": "Toha764"
+      },
+      "type": "correct",
+      "challenge_id": 14,
+      "team": null,
+      "id": 612,
+      "challenge": {
+        "id": 14,
+        "value": 70,
+        "name": "First Spell",
+        "category": "Reverse Engineering"
+      },
+      "date": "2026-05-01T13:22:39.210440+00:00"
+    },
+    {
+      "user": {
+        "id": 11,
+        "name": "Toha764"
+      },
+      "type": "correct",
+      "challenge_id": 4,
+      "team": null,
+      "id": 582,
+      "challenge": {
+        "id": 4,
+        "value": 70,
+        "name": "Owl Post Delay",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T13:15:36.284887+00:00"
+    },
+    {
+      "user": {
+        "id": 11,
+        "name": "Toha764"
+      },
+      "type": "correct",
+      "challenge_id": 6,
+      "team": null,
+      "id": 564,
+      "challenge": {
+        "id": 6,
+        "value": 200,
+        "name": "The Twin Wands",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T13:07:39.600611+00:00"
+    },
+    {
+      "user": {
+        "id": 11,
+        "name": "Toha764"
+      },
+      "type": "correct",
+      "challenge_id": 13,
+      "team": null,
+      "id": 453,
+      "challenge": {
+        "id": 13,
+        "value": 50,
+        "name": "Sharkk",
+        "category": "Networking"
+      },
+      "date": "2026-05-01T12:20:31.899101+00:00"
+    },
+    {
+      "user": {
+        "id": 11,
+        "name": "Toha764"
+      },
+      "type": "correct",
+      "challenge_id": 10,
+      "team": null,
+      "id": 292,
+      "challenge": {
+        "id": 10,
+        "value": 200,
+        "name": "Echoes of the Leaf",
+        "category": "OSINT"
+      },
+      "date": "2026-05-01T11:19:09.033447+00:00"
+    },
+    {
+      "user": {
+        "id": 11,
+        "name": "Toha764"
+      },
+      "type": "correct",
+      "challenge_id": 9,
+      "team": null,
+      "id": 275,
+      "challenge": {
+        "id": 9,
+        "value": 150,
+        "name": "Courage",
+        "category": "OSINT"
+      },
+      "date": "2026-05-01T11:14:10.220851+00:00"
+    },
+    {
+      "user": {
+        "id": 11,
+        "name": "Toha764"
+      },
+      "type": "correct",
+      "challenge_id": 7,
+      "team": null,
+      "id": 261,
+      "challenge": {
+        "id": 7,
+        "value": 150,
+        "name": "View from the room",
+        "category": "OSINT"
+      },
+      "date": "2026-05-01T11:11:29.353333+00:00"
+    },
+    {
+      "user": {
+        "id": 11,
+        "name": "Toha764"
+      },
+      "type": "correct",
+      "challenge_id": 2,
+      "team": null,
+      "id": 114,
+      "challenge": {
+        "id": 2,
+        "value": 80,
+        "name": "The Ravenclaw Keyword",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T10:38:08.586050+00:00"
+    },
+    {
+      "user": {
+        "id": 11,
+        "name": "Toha764"
+      },
+      "type": "correct",
+      "challenge_id": 3,
+      "team": null,
+      "id": 25,
+      "challenge": {
+        "id": 3,
+        "value": 60,
+        "name": "Library Echo",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T10:24:07.629703+00:00"
+    },
+    {
+      "user": {
+        "id": 11,
+        "name": "Toha764"
+      },
+      "type": "correct",
+      "challenge_id": 1,
+      "team": null,
+      "id": 15,
+      "challenge": {
+        "id": 1,
+        "value": 20,
+        "name": "Starting...",
+        "category": "Warm Up"
+      },
+      "date": "2026-05-01T10:22:06.477650+00:00"
+    }
+  ],
+  "meta": {
+    "count": 15
+  }
+}

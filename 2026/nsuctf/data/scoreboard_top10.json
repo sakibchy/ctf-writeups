@@ -1,0 +1,1633 @@
+{
+  "success": true,
+  "data": {
+    "1": {
+      "id": 5,
+      "account_url": "/users/5",
+      "name": "Sakibx",
+      "score": 2955,
+      "bracket_id": null,
+      "bracket_name": null,
+      "solves": [
+        {
+          "challenge_id": 1,
+          "account_id": 5,
+          "team_id": null,
+          "user_id": 5,
+          "value": 20,
+          "date": "2026-05-01T10:19:56.476441Z"
+        },
+        {
+          "challenge_id": 3,
+          "account_id": 5,
+          "team_id": null,
+          "user_id": 5,
+          "value": 60,
+          "date": "2026-05-01T10:22:55.212576Z"
+        },
+        {
+          "challenge_id": 4,
+          "account_id": 5,
+          "team_id": null,
+          "user_id": 5,
+          "value": 70,
+          "date": "2026-05-01T10:30:42.250256Z"
+        },
+        {
+          "challenge_id": 2,
+          "account_id": 5,
+          "team_id": null,
+          "user_id": 5,
+          "value": 80,
+          "date": "2026-05-01T10:33:49.374425Z"
+        },
+        {
+          "challenge_id": 9,
+          "account_id": 5,
+          "team_id": null,
+          "user_id": 5,
+          "value": 150,
+          "date": "2026-05-01T10:56:51.206767Z"
+        },
+        {
+          "challenge_id": 10,
+          "account_id": 5,
+          "team_id": null,
+          "user_id": 5,
+          "value": 200,
+          "date": "2026-05-01T11:07:22.263302Z"
+        },
+        {
+          "challenge_id": 13,
+          "account_id": 5,
+          "team_id": null,
+          "user_id": 5,
+          "value": 50,
+          "date": "2026-05-01T11:14:15.047754Z"
+        },
+        {
+          "challenge_id": 14,
+          "account_id": 5,
+          "team_id": null,
+          "user_id": 5,
+          "value": 70,
+          "date": "2026-05-01T11:44:25.106422Z"
+        },
+        {
+          "challenge_id": 18,
+          "account_id": 5,
+          "team_id": null,
+          "user_id": 5,
+          "value": 100,
+          "date": "2026-05-01T11:50:24.011109Z"
+        },
+        {
+          "challenge_id": 11,
+          "account_id": 5,
+          "team_id": null,
+          "user_id": 5,
+          "value": 120,
+          "date": "2026-05-01T12:01:40.075542Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 5,
+          "team_id": null,
+          "user_id": 5,
+          "value": -5,
+          "date": "2026-05-01T12:14:56.177958Z"
+        },
+        {
+          "challenge_id": 6,
+          "account_id": 5,
+          "team_id": null,
+          "user_id": 5,
+          "value": 200,
+          "date": "2026-05-01T12:23:50.674196Z"
+        },
+        {
+          "challenge_id": 15,
+          "account_id": 5,
+          "team_id": null,
+          "user_id": 5,
+          "value": 170,
+          "date": "2026-05-01T12:26:53.849653Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 5,
+          "team_id": null,
+          "user_id": 5,
+          "value": 0,
+          "date": "2026-05-01T12:39:09.635207Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 5,
+          "team_id": null,
+          "user_id": 5,
+          "value": 0,
+          "date": "2026-05-01T12:39:30.897628Z"
+        },
+        {
+          "challenge_id": 23,
+          "account_id": 5,
+          "team_id": null,
+          "user_id": 5,
+          "value": 100,
+          "date": "2026-05-01T13:19:50.766416Z"
+        },
+        {
+          "challenge_id": 8,
+          "account_id": 5,
+          "team_id": null,
+          "user_id": 5,
+          "value": 400,
+          "date": "2026-05-01T13:32:58.652382Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 5,
+          "team_id": null,
+          "user_id": 5,
+          "value": 0,
+          "date": "2026-05-01T13:47:06.619286Z"
+        },
+        {
+          "challenge_id": 16,
+          "account_id": 5,
+          "team_id": null,
+          "user_id": 5,
+          "value": 100,
+          "date": "2026-05-01T14:49:19.816409Z"
+        },
+        {
+          "challenge_id": 22,
+          "account_id": 5,
+          "team_id": null,
+          "user_id": 5,
+          "value": 350,
+          "date": "2026-05-01T14:50:12.902206Z"
+        },
+        {
+          "challenge_id": 17,
+          "account_id": 5,
+          "team_id": null,
+          "user_id": 5,
+          "value": 120,
+          "date": "2026-05-01T14:55:42.879121Z"
+        },
+        {
+          "challenge_id": 20,
+          "account_id": 5,
+          "team_id": null,
+          "user_id": 5,
+          "value": 350,
+          "date": "2026-05-01T15:05:09.772966Z"
+        },
+        {
+          "challenge_id": 21,
+          "account_id": 5,
+          "team_id": null,
+          "user_id": 5,
+          "value": 250,
+          "date": "2026-05-01T15:14:53.534178Z"
+        }
+      ]
+    },
+    "2": {
+      "id": 2,
+      "account_url": "/users/2",
+      "name": "raf66",
+      "score": 2290,
+      "bracket_id": null,
+      "bracket_name": null,
+      "solves": [
+        {
+          "challenge_id": 7,
+          "account_id": 2,
+          "team_id": null,
+          "user_id": 2,
+          "value": 150,
+          "date": "2026-05-01T10:32:38.061782Z"
+        },
+        {
+          "challenge_id": 1,
+          "account_id": 2,
+          "team_id": null,
+          "user_id": 2,
+          "value": 20,
+          "date": "2026-05-01T10:32:45.293723Z"
+        },
+        {
+          "challenge_id": 3,
+          "account_id": 2,
+          "team_id": null,
+          "user_id": 2,
+          "value": 60,
+          "date": "2026-05-01T10:33:18.704537Z"
+        },
+        {
+          "challenge_id": 4,
+          "account_id": 2,
+          "team_id": null,
+          "user_id": 2,
+          "value": 70,
+          "date": "2026-05-01T10:45:31.682025Z"
+        },
+        {
+          "challenge_id": 10,
+          "account_id": 2,
+          "team_id": null,
+          "user_id": 2,
+          "value": 200,
+          "date": "2026-05-01T10:50:55.069848Z"
+        },
+        {
+          "challenge_id": 2,
+          "account_id": 2,
+          "team_id": null,
+          "user_id": 2,
+          "value": 80,
+          "date": "2026-05-01T10:52:25.622623Z"
+        },
+        {
+          "challenge_id": 9,
+          "account_id": 2,
+          "team_id": null,
+          "user_id": 2,
+          "value": 150,
+          "date": "2026-05-01T10:53:32.960986Z"
+        },
+        {
+          "challenge_id": 11,
+          "account_id": 2,
+          "team_id": null,
+          "user_id": 2,
+          "value": 120,
+          "date": "2026-05-01T11:31:01.337424Z"
+        },
+        {
+          "challenge_id": 13,
+          "account_id": 2,
+          "team_id": null,
+          "user_id": 2,
+          "value": 50,
+          "date": "2026-05-01T11:55:36.420909Z"
+        },
+        {
+          "challenge_id": 6,
+          "account_id": 2,
+          "team_id": null,
+          "user_id": 2,
+          "value": 200,
+          "date": "2026-05-01T12:29:04.954967Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 2,
+          "team_id": null,
+          "user_id": 2,
+          "value": 0,
+          "date": "2026-05-01T12:29:30.163250Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 2,
+          "team_id": null,
+          "user_id": 2,
+          "value": 0,
+          "date": "2026-05-01T12:29:38.126443Z"
+        },
+        {
+          "challenge_id": 23,
+          "account_id": 2,
+          "team_id": null,
+          "user_id": 2,
+          "value": 100,
+          "date": "2026-05-01T13:16:49.855820Z"
+        },
+        {
+          "challenge_id": 14,
+          "account_id": 2,
+          "team_id": null,
+          "user_id": 2,
+          "value": 70,
+          "date": "2026-05-01T13:36:40.942993Z"
+        },
+        {
+          "challenge_id": 18,
+          "account_id": 2,
+          "team_id": null,
+          "user_id": 2,
+          "value": 100,
+          "date": "2026-05-01T13:42:23.504458Z"
+        },
+        {
+          "challenge_id": 8,
+          "account_id": 2,
+          "team_id": null,
+          "user_id": 2,
+          "value": 400,
+          "date": "2026-05-01T13:50:16.617053Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 2,
+          "team_id": null,
+          "user_id": 2,
+          "value": 0,
+          "date": "2026-05-01T14:02:11.789838Z"
+        },
+        {
+          "challenge_id": 15,
+          "account_id": 2,
+          "team_id": null,
+          "user_id": 2,
+          "value": 170,
+          "date": "2026-05-01T14:06:18.157935Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 2,
+          "team_id": null,
+          "user_id": 2,
+          "value": 0,
+          "date": "2026-05-01T14:21:12.195718Z"
+        },
+        {
+          "challenge_id": 20,
+          "account_id": 2,
+          "team_id": null,
+          "user_id": 2,
+          "value": 350,
+          "date": "2026-05-01T15:27:24.921585Z"
+        }
+      ]
+    },
+    "3": {
+      "id": 4,
+      "account_url": "/users/4",
+      "name": "Copperfield",
+      "score": 2285,
+      "bracket_id": null,
+      "bracket_name": null,
+      "solves": [
+        {
+          "challenge_id": 1,
+          "account_id": 4,
+          "team_id": null,
+          "user_id": 4,
+          "value": 20,
+          "date": "2026-05-01T10:21:44.376708Z"
+        },
+        {
+          "challenge_id": 7,
+          "account_id": 4,
+          "team_id": null,
+          "user_id": 4,
+          "value": 150,
+          "date": "2026-05-01T10:24:43.292551Z"
+        },
+        {
+          "challenge_id": 3,
+          "account_id": 4,
+          "team_id": null,
+          "user_id": 4,
+          "value": 60,
+          "date": "2026-05-01T10:25:33.601369Z"
+        },
+        {
+          "challenge_id": 4,
+          "account_id": 4,
+          "team_id": null,
+          "user_id": 4,
+          "value": 70,
+          "date": "2026-05-01T10:28:48.637359Z"
+        },
+        {
+          "challenge_id": 2,
+          "account_id": 4,
+          "team_id": null,
+          "user_id": 4,
+          "value": 80,
+          "date": "2026-05-01T10:50:47.038749Z"
+        },
+        {
+          "challenge_id": 10,
+          "account_id": 4,
+          "team_id": null,
+          "user_id": 4,
+          "value": 200,
+          "date": "2026-05-01T10:57:55.403547Z"
+        },
+        {
+          "challenge_id": 9,
+          "account_id": 4,
+          "team_id": null,
+          "user_id": 4,
+          "value": 150,
+          "date": "2026-05-01T10:59:28.410062Z"
+        },
+        {
+          "challenge_id": 13,
+          "account_id": 4,
+          "team_id": null,
+          "user_id": 4,
+          "value": 50,
+          "date": "2026-05-01T11:01:56.774367Z"
+        },
+        {
+          "challenge_id": 14,
+          "account_id": 4,
+          "team_id": null,
+          "user_id": 4,
+          "value": 70,
+          "date": "2026-05-01T11:30:47.923352Z"
+        },
+        {
+          "challenge_id": 18,
+          "account_id": 4,
+          "team_id": null,
+          "user_id": 4,
+          "value": 100,
+          "date": "2026-05-01T11:31:09.222756Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 4,
+          "team_id": null,
+          "user_id": 4,
+          "value": 0,
+          "date": "2026-05-01T12:24:55.031780Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 4,
+          "team_id": null,
+          "user_id": 4,
+          "value": 0,
+          "date": "2026-05-01T12:29:36.771436Z"
+        },
+        {
+          "challenge_id": 15,
+          "account_id": 4,
+          "team_id": null,
+          "user_id": 4,
+          "value": 170,
+          "date": "2026-05-01T12:37:26.360388Z"
+        },
+        {
+          "challenge_id": 11,
+          "account_id": 4,
+          "team_id": null,
+          "user_id": 4,
+          "value": 120,
+          "date": "2026-05-01T13:02:14.344504Z"
+        },
+        {
+          "challenge_id": 6,
+          "account_id": 4,
+          "team_id": null,
+          "user_id": 4,
+          "value": 200,
+          "date": "2026-05-01T13:07:29.703751Z"
+        },
+        {
+          "challenge_id": 23,
+          "account_id": 4,
+          "team_id": null,
+          "user_id": 4,
+          "value": 100,
+          "date": "2026-05-01T13:19:14.153970Z"
+        },
+        {
+          "challenge_id": 8,
+          "account_id": 4,
+          "team_id": null,
+          "user_id": 4,
+          "value": 400,
+          "date": "2026-05-01T13:20:49.602883Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 4,
+          "team_id": null,
+          "user_id": 4,
+          "value": 0,
+          "date": "2026-05-01T13:54:26.807558Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 4,
+          "team_id": null,
+          "user_id": 4,
+          "value": 0,
+          "date": "2026-05-01T13:54:37.666464Z"
+        },
+        {
+          "challenge_id": 20,
+          "account_id": 4,
+          "team_id": null,
+          "user_id": 4,
+          "value": 350,
+          "date": "2026-05-01T14:11:31.055431Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 4,
+          "team_id": null,
+          "user_id": 4,
+          "value": -5,
+          "date": "2026-05-01T15:00:52.182209Z"
+        }
+      ]
+    },
+    "4": {
+      "id": 7,
+      "account_url": "/users/7",
+      "name": "Rishat",
+      "score": 2200,
+      "bracket_id": null,
+      "bracket_name": null,
+      "solves": [
+        {
+          "challenge_id": 14,
+          "account_id": 7,
+          "team_id": null,
+          "user_id": 7,
+          "value": 70,
+          "date": "2026-05-01T10:57:40.599472Z"
+        },
+        {
+          "challenge_id": 13,
+          "account_id": 7,
+          "team_id": null,
+          "user_id": 7,
+          "value": 50,
+          "date": "2026-05-01T11:06:03.329073Z"
+        },
+        {
+          "challenge_id": 18,
+          "account_id": 7,
+          "team_id": null,
+          "user_id": 7,
+          "value": 100,
+          "date": "2026-05-01T11:32:55.152982Z"
+        },
+        {
+          "challenge_id": 9,
+          "account_id": 7,
+          "team_id": null,
+          "user_id": 7,
+          "value": 150,
+          "date": "2026-05-01T11:44:36.532348Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 7,
+          "team_id": null,
+          "user_id": 7,
+          "value": -5,
+          "date": "2026-05-01T12:10:00.353487Z"
+        },
+        {
+          "challenge_id": 10,
+          "account_id": 7,
+          "team_id": null,
+          "user_id": 7,
+          "value": 200,
+          "date": "2026-05-01T12:20:09.484275Z"
+        },
+        {
+          "challenge_id": 3,
+          "account_id": 7,
+          "team_id": null,
+          "user_id": 7,
+          "value": 60,
+          "date": "2026-05-01T12:22:42.060748Z"
+        },
+        {
+          "challenge_id": 4,
+          "account_id": 7,
+          "team_id": null,
+          "user_id": 7,
+          "value": 70,
+          "date": "2026-05-01T12:23:51.617416Z"
+        },
+        {
+          "challenge_id": 2,
+          "account_id": 7,
+          "team_id": null,
+          "user_id": 7,
+          "value": 80,
+          "date": "2026-05-01T12:25:35.210779Z"
+        },
+        {
+          "challenge_id": 6,
+          "account_id": 7,
+          "team_id": null,
+          "user_id": 7,
+          "value": 200,
+          "date": "2026-05-01T12:39:33.535434Z"
+        },
+        {
+          "challenge_id": 11,
+          "account_id": 7,
+          "team_id": null,
+          "user_id": 7,
+          "value": 120,
+          "date": "2026-05-01T12:44:09.728768Z"
+        },
+        {
+          "challenge_id": 1,
+          "account_id": 7,
+          "team_id": null,
+          "user_id": 7,
+          "value": 20,
+          "date": "2026-05-01T13:14:00.764349Z"
+        },
+        {
+          "challenge_id": 8,
+          "account_id": 7,
+          "team_id": null,
+          "user_id": 7,
+          "value": 400,
+          "date": "2026-05-01T13:16:18.921924Z"
+        },
+        {
+          "challenge_id": 23,
+          "account_id": 7,
+          "team_id": null,
+          "user_id": 7,
+          "value": 100,
+          "date": "2026-05-01T13:21:08.503974Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 7,
+          "team_id": null,
+          "user_id": 7,
+          "value": -15,
+          "date": "2026-05-01T13:37:00.678874Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 7,
+          "team_id": null,
+          "user_id": 7,
+          "value": 0,
+          "date": "2026-05-01T13:53:19.381372Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 7,
+          "team_id": null,
+          "user_id": 7,
+          "value": 0,
+          "date": "2026-05-01T14:09:00.007183Z"
+        },
+        {
+          "challenge_id": 20,
+          "account_id": 7,
+          "team_id": null,
+          "user_id": 7,
+          "value": 350,
+          "date": "2026-05-01T15:27:27.353360Z"
+        },
+        {
+          "challenge_id": 21,
+          "account_id": 7,
+          "team_id": null,
+          "user_id": 7,
+          "value": 250,
+          "date": "2026-05-01T15:29:51.273896Z"
+        }
+      ]
+    },
+    "5": {
+      "id": 6,
+      "account_url": "/users/6",
+      "name": "BunnyWarlock",
+      "score": 1940,
+      "bracket_id": null,
+      "bracket_name": null,
+      "solves": [
+        {
+          "challenge_id": 7,
+          "account_id": 6,
+          "team_id": null,
+          "user_id": 6,
+          "value": 150,
+          "date": "2026-05-01T10:34:08.962639Z"
+        },
+        {
+          "challenge_id": 1,
+          "account_id": 6,
+          "team_id": null,
+          "user_id": 6,
+          "value": 20,
+          "date": "2026-05-01T10:34:39.218257Z"
+        },
+        {
+          "challenge_id": 3,
+          "account_id": 6,
+          "team_id": null,
+          "user_id": 6,
+          "value": 60,
+          "date": "2026-05-01T10:36:43.176118Z"
+        },
+        {
+          "challenge_id": 4,
+          "account_id": 6,
+          "team_id": null,
+          "user_id": 6,
+          "value": 70,
+          "date": "2026-05-01T10:40:54.246523Z"
+        },
+        {
+          "challenge_id": 2,
+          "account_id": 6,
+          "team_id": null,
+          "user_id": 6,
+          "value": 80,
+          "date": "2026-05-01T10:44:09.563913Z"
+        },
+        {
+          "challenge_id": 9,
+          "account_id": 6,
+          "team_id": null,
+          "user_id": 6,
+          "value": 150,
+          "date": "2026-05-01T11:11:45.430283Z"
+        },
+        {
+          "challenge_id": 14,
+          "account_id": 6,
+          "team_id": null,
+          "user_id": 6,
+          "value": 70,
+          "date": "2026-05-01T11:14:06.878940Z"
+        },
+        {
+          "challenge_id": 18,
+          "account_id": 6,
+          "team_id": null,
+          "user_id": 6,
+          "value": 100,
+          "date": "2026-05-01T11:17:20.141104Z"
+        },
+        {
+          "challenge_id": 10,
+          "account_id": 6,
+          "team_id": null,
+          "user_id": 6,
+          "value": 200,
+          "date": "2026-05-01T11:25:28.829128Z"
+        },
+        {
+          "challenge_id": 13,
+          "account_id": 6,
+          "team_id": null,
+          "user_id": 6,
+          "value": 50,
+          "date": "2026-05-01T11:30:47.304232Z"
+        },
+        {
+          "challenge_id": 6,
+          "account_id": 6,
+          "team_id": null,
+          "user_id": 6,
+          "value": 200,
+          "date": "2026-05-01T12:30:34.360682Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 6,
+          "team_id": null,
+          "user_id": 6,
+          "value": 0,
+          "date": "2026-05-01T12:45:56.914859Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 6,
+          "team_id": null,
+          "user_id": 6,
+          "value": 0,
+          "date": "2026-05-01T12:50:17.189915Z"
+        },
+        {
+          "challenge_id": 8,
+          "account_id": 6,
+          "team_id": null,
+          "user_id": 6,
+          "value": 400,
+          "date": "2026-05-01T13:09:48.055768Z"
+        },
+        {
+          "challenge_id": 23,
+          "account_id": 6,
+          "team_id": null,
+          "user_id": 6,
+          "value": 100,
+          "date": "2026-05-01T13:18:55.326971Z"
+        },
+        {
+          "challenge_id": 11,
+          "account_id": 6,
+          "team_id": null,
+          "user_id": 6,
+          "value": 120,
+          "date": "2026-05-01T13:53:56.878647Z"
+        },
+        {
+          "challenge_id": 15,
+          "account_id": 6,
+          "team_id": null,
+          "user_id": 6,
+          "value": 170,
+          "date": "2026-05-01T14:07:42.166894Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 6,
+          "team_id": null,
+          "user_id": 6,
+          "value": 0,
+          "date": "2026-05-01T14:09:07.002975Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 6,
+          "team_id": null,
+          "user_id": 6,
+          "value": 0,
+          "date": "2026-05-01T14:42:25.762576Z"
+        }
+      ]
+    },
+    "6": {
+      "id": 11,
+      "account_url": "/users/11",
+      "name": "Toha764",
+      "score": 1935,
+      "bracket_id": null,
+      "bracket_name": null,
+      "solves": [
+        {
+          "challenge_id": 1,
+          "account_id": 11,
+          "team_id": null,
+          "user_id": 11,
+          "value": 20,
+          "date": "2026-05-01T10:22:06.477650Z"
+        },
+        {
+          "challenge_id": 3,
+          "account_id": 11,
+          "team_id": null,
+          "user_id": 11,
+          "value": 60,
+          "date": "2026-05-01T10:24:07.629703Z"
+        },
+        {
+          "challenge_id": 2,
+          "account_id": 11,
+          "team_id": null,
+          "user_id": 11,
+          "value": 80,
+          "date": "2026-05-01T10:38:08.586050Z"
+        },
+        {
+          "challenge_id": 7,
+          "account_id": 11,
+          "team_id": null,
+          "user_id": 11,
+          "value": 150,
+          "date": "2026-05-01T11:11:29.353333Z"
+        },
+        {
+          "challenge_id": 9,
+          "account_id": 11,
+          "team_id": null,
+          "user_id": 11,
+          "value": 150,
+          "date": "2026-05-01T11:14:10.220851Z"
+        },
+        {
+          "challenge_id": 10,
+          "account_id": 11,
+          "team_id": null,
+          "user_id": 11,
+          "value": 200,
+          "date": "2026-05-01T11:19:09.033447Z"
+        },
+        {
+          "challenge_id": 13,
+          "account_id": 11,
+          "team_id": null,
+          "user_id": 11,
+          "value": 50,
+          "date": "2026-05-01T12:20:31.899101Z"
+        },
+        {
+          "challenge_id": 6,
+          "account_id": 11,
+          "team_id": null,
+          "user_id": 11,
+          "value": 200,
+          "date": "2026-05-01T13:07:39.600611Z"
+        },
+        {
+          "challenge_id": 4,
+          "account_id": 11,
+          "team_id": null,
+          "user_id": 11,
+          "value": 70,
+          "date": "2026-05-01T13:15:36.284887Z"
+        },
+        {
+          "challenge_id": 14,
+          "account_id": 11,
+          "team_id": null,
+          "user_id": 11,
+          "value": 70,
+          "date": "2026-05-01T13:22:39.210440Z"
+        },
+        {
+          "challenge_id": 18,
+          "account_id": 11,
+          "team_id": null,
+          "user_id": 11,
+          "value": 100,
+          "date": "2026-05-01T13:31:46.956769Z"
+        },
+        {
+          "challenge_id": 23,
+          "account_id": 11,
+          "team_id": null,
+          "user_id": 11,
+          "value": 100,
+          "date": "2026-05-01T13:33:21.329649Z"
+        },
+        {
+          "challenge_id": 11,
+          "account_id": 11,
+          "team_id": null,
+          "user_id": 11,
+          "value": 120,
+          "date": "2026-05-01T13:45:13.952363Z"
+        },
+        {
+          "challenge_id": 8,
+          "account_id": 11,
+          "team_id": null,
+          "user_id": 11,
+          "value": 400,
+          "date": "2026-05-01T13:55:23.748745Z"
+        },
+        {
+          "challenge_id": 15,
+          "account_id": 11,
+          "team_id": null,
+          "user_id": 11,
+          "value": 170,
+          "date": "2026-05-01T14:13:06.419910Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 11,
+          "team_id": null,
+          "user_id": 11,
+          "value": -5,
+          "date": "2026-05-01T15:00:37.035956Z"
+        }
+      ]
+    },
+    "7": {
+      "id": 3,
+      "account_url": "/users/3",
+      "name": "Basit03",
+      "score": 1770,
+      "bracket_id": null,
+      "bracket_name": null,
+      "solves": [
+        {
+          "challenge_id": 7,
+          "account_id": 3,
+          "team_id": null,
+          "user_id": 3,
+          "value": 150,
+          "date": "2026-05-01T10:22:42.457975Z"
+        },
+        {
+          "challenge_id": 3,
+          "account_id": 3,
+          "team_id": null,
+          "user_id": 3,
+          "value": 60,
+          "date": "2026-05-01T10:23:59.075040Z"
+        },
+        {
+          "challenge_id": 1,
+          "account_id": 3,
+          "team_id": null,
+          "user_id": 3,
+          "value": 20,
+          "date": "2026-05-01T10:24:13.694924Z"
+        },
+        {
+          "challenge_id": 4,
+          "account_id": 3,
+          "team_id": null,
+          "user_id": 3,
+          "value": 70,
+          "date": "2026-05-01T10:28:23.528087Z"
+        },
+        {
+          "challenge_id": 2,
+          "account_id": 3,
+          "team_id": null,
+          "user_id": 3,
+          "value": 80,
+          "date": "2026-05-01T10:29:49.223324Z"
+        },
+        {
+          "challenge_id": 10,
+          "account_id": 3,
+          "team_id": null,
+          "user_id": 3,
+          "value": 200,
+          "date": "2026-05-01T10:48:52.706273Z"
+        },
+        {
+          "challenge_id": 13,
+          "account_id": 3,
+          "team_id": null,
+          "user_id": 3,
+          "value": 50,
+          "date": "2026-05-01T11:00:44.998818Z"
+        },
+        {
+          "challenge_id": 9,
+          "account_id": 3,
+          "team_id": null,
+          "user_id": 3,
+          "value": 150,
+          "date": "2026-05-01T11:08:26.468911Z"
+        },
+        {
+          "challenge_id": 16,
+          "account_id": 3,
+          "team_id": null,
+          "user_id": 3,
+          "value": 100,
+          "date": "2026-05-01T12:12:36.644358Z"
+        },
+        {
+          "challenge_id": 17,
+          "account_id": 3,
+          "team_id": null,
+          "user_id": 3,
+          "value": 120,
+          "date": "2026-05-01T12:16:22.952817Z"
+        },
+        {
+          "challenge_id": 6,
+          "account_id": 3,
+          "team_id": null,
+          "user_id": 3,
+          "value": 200,
+          "date": "2026-05-01T12:43:31.649938Z"
+        },
+        {
+          "challenge_id": 14,
+          "account_id": 3,
+          "team_id": null,
+          "user_id": 3,
+          "value": 70,
+          "date": "2026-05-01T13:20:38.196618Z"
+        },
+        {
+          "challenge_id": 23,
+          "account_id": 3,
+          "team_id": null,
+          "user_id": 3,
+          "value": 100,
+          "date": "2026-05-01T13:33:30.141535Z"
+        },
+        {
+          "challenge_id": 8,
+          "account_id": 3,
+          "team_id": null,
+          "user_id": 3,
+          "value": 400,
+          "date": "2026-05-01T13:34:52.293722Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 3,
+          "team_id": null,
+          "user_id": 3,
+          "value": 0,
+          "date": "2026-05-01T13:36:32.267782Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 3,
+          "team_id": null,
+          "user_id": 3,
+          "value": 0,
+          "date": "2026-05-01T13:36:45.852535Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 3,
+          "team_id": null,
+          "user_id": 3,
+          "value": 0,
+          "date": "2026-05-01T14:16:17.621857Z"
+        }
+      ]
+    },
+    "8": {
+      "id": 14,
+      "account_url": "/users/14",
+      "name": "Monarch",
+      "score": 1650,
+      "bracket_id": null,
+      "bracket_name": null,
+      "solves": [
+        {
+          "challenge_id": 7,
+          "account_id": 14,
+          "team_id": null,
+          "user_id": 14,
+          "value": 150,
+          "date": "2026-05-01T10:40:48.714300Z"
+        },
+        {
+          "challenge_id": 1,
+          "account_id": 14,
+          "team_id": null,
+          "user_id": 14,
+          "value": 20,
+          "date": "2026-05-01T10:41:11.955544Z"
+        },
+        {
+          "challenge_id": 3,
+          "account_id": 14,
+          "team_id": null,
+          "user_id": 14,
+          "value": 60,
+          "date": "2026-05-01T10:48:03.800908Z"
+        },
+        {
+          "challenge_id": 2,
+          "account_id": 14,
+          "team_id": null,
+          "user_id": 14,
+          "value": 80,
+          "date": "2026-05-01T10:48:59.304916Z"
+        },
+        {
+          "challenge_id": 4,
+          "account_id": 14,
+          "team_id": null,
+          "user_id": 14,
+          "value": 70,
+          "date": "2026-05-01T10:53:19.907536Z"
+        },
+        {
+          "challenge_id": 9,
+          "account_id": 14,
+          "team_id": null,
+          "user_id": 14,
+          "value": 150,
+          "date": "2026-05-01T10:56:46.429453Z"
+        },
+        {
+          "challenge_id": 10,
+          "account_id": 14,
+          "team_id": null,
+          "user_id": 14,
+          "value": 200,
+          "date": "2026-05-01T11:24:28.531076Z"
+        },
+        {
+          "challenge_id": 13,
+          "account_id": 14,
+          "team_id": null,
+          "user_id": 14,
+          "value": 50,
+          "date": "2026-05-01T12:18:27.874461Z"
+        },
+        {
+          "challenge_id": 6,
+          "account_id": 14,
+          "team_id": null,
+          "user_id": 14,
+          "value": 200,
+          "date": "2026-05-01T12:41:56.805824Z"
+        },
+        {
+          "challenge_id": 23,
+          "account_id": 14,
+          "team_id": null,
+          "user_id": 14,
+          "value": 100,
+          "date": "2026-05-01T13:24:18.315472Z"
+        },
+        {
+          "challenge_id": 8,
+          "account_id": 14,
+          "team_id": null,
+          "user_id": 14,
+          "value": 400,
+          "date": "2026-05-01T13:24:41.335746Z"
+        },
+        {
+          "challenge_id": 14,
+          "account_id": 14,
+          "team_id": null,
+          "user_id": 14,
+          "value": 70,
+          "date": "2026-05-01T13:57:20.678197Z"
+        },
+        {
+          "challenge_id": 18,
+          "account_id": 14,
+          "team_id": null,
+          "user_id": 14,
+          "value": 100,
+          "date": "2026-05-01T14:16:38.843474Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 14,
+          "team_id": null,
+          "user_id": 14,
+          "value": 0,
+          "date": "2026-05-01T14:32:35.655192Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 14,
+          "team_id": null,
+          "user_id": 14,
+          "value": 0,
+          "date": "2026-05-01T14:32:46.049670Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 14,
+          "team_id": null,
+          "user_id": 14,
+          "value": 0,
+          "date": "2026-05-01T14:32:51.922815Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 14,
+          "team_id": null,
+          "user_id": 14,
+          "value": 0,
+          "date": "2026-05-01T14:35:42.149246Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 14,
+          "team_id": null,
+          "user_id": 14,
+          "value": 0,
+          "date": "2026-05-01T14:36:45.178347Z"
+        }
+      ]
+    },
+    "9": {
+      "id": 9,
+      "account_url": "/users/9",
+      "name": "Ahnaf",
+      "score": 1650,
+      "bracket_id": null,
+      "bracket_name": null,
+      "solves": [
+        {
+          "challenge_id": 7,
+          "account_id": 9,
+          "team_id": null,
+          "user_id": 9,
+          "value": 150,
+          "date": "2026-05-01T10:18:50.615662Z"
+        },
+        {
+          "challenge_id": 1,
+          "account_id": 9,
+          "team_id": null,
+          "user_id": 9,
+          "value": 20,
+          "date": "2026-05-01T10:20:02.575977Z"
+        },
+        {
+          "challenge_id": 3,
+          "account_id": 9,
+          "team_id": null,
+          "user_id": 9,
+          "value": 60,
+          "date": "2026-05-01T10:21:43.735921Z"
+        },
+        {
+          "challenge_id": 4,
+          "account_id": 9,
+          "team_id": null,
+          "user_id": 9,
+          "value": 70,
+          "date": "2026-05-01T10:24:06.884382Z"
+        },
+        {
+          "challenge_id": 2,
+          "account_id": 9,
+          "team_id": null,
+          "user_id": 9,
+          "value": 80,
+          "date": "2026-05-01T10:27:27.607900Z"
+        },
+        {
+          "challenge_id": 9,
+          "account_id": 9,
+          "team_id": null,
+          "user_id": 9,
+          "value": 150,
+          "date": "2026-05-01T10:53:54.745312Z"
+        },
+        {
+          "challenge_id": 14,
+          "account_id": 9,
+          "team_id": null,
+          "user_id": 9,
+          "value": 70,
+          "date": "2026-05-01T11:10:00.180030Z"
+        },
+        {
+          "challenge_id": 13,
+          "account_id": 9,
+          "team_id": null,
+          "user_id": 9,
+          "value": 50,
+          "date": "2026-05-01T11:13:06.928907Z"
+        },
+        {
+          "challenge_id": 18,
+          "account_id": 9,
+          "team_id": null,
+          "user_id": 9,
+          "value": 100,
+          "date": "2026-05-01T11:28:04.902762Z"
+        },
+        {
+          "challenge_id": 10,
+          "account_id": 9,
+          "team_id": null,
+          "user_id": 9,
+          "value": 200,
+          "date": "2026-05-01T12:18:37.953821Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 9,
+          "team_id": null,
+          "user_id": 9,
+          "value": 0,
+          "date": "2026-05-01T12:24:45.247035Z"
+        },
+        {
+          "challenge_id": 6,
+          "account_id": 9,
+          "team_id": null,
+          "user_id": 9,
+          "value": 200,
+          "date": "2026-05-01T12:57:40.366315Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 9,
+          "team_id": null,
+          "user_id": 9,
+          "value": 0,
+          "date": "2026-05-01T12:58:12.509694Z"
+        },
+        {
+          "challenge_id": 23,
+          "account_id": 9,
+          "team_id": null,
+          "user_id": 9,
+          "value": 100,
+          "date": "2026-05-01T14:34:15.061380Z"
+        },
+        {
+          "challenge_id": 8,
+          "account_id": 9,
+          "team_id": null,
+          "user_id": 9,
+          "value": 400,
+          "date": "2026-05-01T14:40:37.487587Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 9,
+          "team_id": null,
+          "user_id": 9,
+          "value": 0,
+          "date": "2026-05-01T14:56:26.954172Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 9,
+          "team_id": null,
+          "user_id": 9,
+          "value": 0,
+          "date": "2026-05-01T15:24:07.785480Z"
+        }
+      ]
+    },
+    "10": {
+      "id": 18,
+      "account_url": "/users/18",
+      "name": "FATNAZ",
+      "score": 1630,
+      "bracket_id": null,
+      "bracket_name": null,
+      "solves": [
+        {
+          "challenge_id": 1,
+          "account_id": 18,
+          "team_id": null,
+          "user_id": 18,
+          "value": 20,
+          "date": "2026-05-01T10:22:12.075735Z"
+        },
+        {
+          "challenge_id": 7,
+          "account_id": 18,
+          "team_id": null,
+          "user_id": 18,
+          "value": 150,
+          "date": "2026-05-01T10:44:13.284222Z"
+        },
+        {
+          "challenge_id": 2,
+          "account_id": 18,
+          "team_id": null,
+          "user_id": 18,
+          "value": 80,
+          "date": "2026-05-01T10:47:48.551507Z"
+        },
+        {
+          "challenge_id": 3,
+          "account_id": 18,
+          "team_id": null,
+          "user_id": 18,
+          "value": 60,
+          "date": "2026-05-01T10:49:41.668057Z"
+        },
+        {
+          "challenge_id": 4,
+          "account_id": 18,
+          "team_id": null,
+          "user_id": 18,
+          "value": 70,
+          "date": "2026-05-01T10:53:41.147127Z"
+        },
+        {
+          "challenge_id": 9,
+          "account_id": 18,
+          "team_id": null,
+          "user_id": 18,
+          "value": 150,
+          "date": "2026-05-01T11:12:53.079992Z"
+        },
+        {
+          "challenge_id": 10,
+          "account_id": 18,
+          "team_id": null,
+          "user_id": 18,
+          "value": 200,
+          "date": "2026-05-01T11:25:00.664408Z"
+        },
+        {
+          "challenge_id": 13,
+          "account_id": 18,
+          "team_id": null,
+          "user_id": 18,
+          "value": 50,
+          "date": "2026-05-01T12:17:29.164414Z"
+        },
+        {
+          "challenge_id": 6,
+          "account_id": 18,
+          "team_id": null,
+          "user_id": 18,
+          "value": 200,
+          "date": "2026-05-01T12:47:40.726040Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 18,
+          "team_id": null,
+          "user_id": 18,
+          "value": 0,
+          "date": "2026-05-01T12:55:27.237192Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 18,
+          "team_id": null,
+          "user_id": 18,
+          "value": 0,
+          "date": "2026-05-01T12:55:41.157869Z"
+        },
+        {
+          "challenge_id": 23,
+          "account_id": 18,
+          "team_id": null,
+          "user_id": 18,
+          "value": 100,
+          "date": "2026-05-01T13:23:02.536422Z"
+        },
+        {
+          "challenge_id": 8,
+          "account_id": 18,
+          "team_id": null,
+          "user_id": 18,
+          "value": 400,
+          "date": "2026-05-01T13:23:32.414271Z"
+        },
+        {
+          "challenge_id": 14,
+          "account_id": 18,
+          "team_id": null,
+          "user_id": 18,
+          "value": 70,
+          "date": "2026-05-01T13:51:52.588069Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 18,
+          "team_id": null,
+          "user_id": 18,
+          "value": 0,
+          "date": "2026-05-01T13:58:14.584925Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 18,
+          "team_id": null,
+          "user_id": 18,
+          "value": -5,
+          "date": "2026-05-01T14:00:17.178902Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 18,
+          "team_id": null,
+          "user_id": 18,
+          "value": 0,
+          "date": "2026-05-01T14:02:34.430842Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 18,
+          "team_id": null,
+          "user_id": 18,
+          "value": 0,
+          "date": "2026-05-01T14:22:18.541890Z"
+        },
+        {
+          "challenge_id": 18,
+          "account_id": 18,
+          "team_id": null,
+          "user_id": 18,
+          "value": 100,
+          "date": "2026-05-01T14:32:19.454982Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 18,
+          "team_id": null,
+          "user_id": 18,
+          "value": -5,
+          "date": "2026-05-01T14:37:32.253008Z"
+        },
+        {
+          "challenge_id": null,
+          "account_id": 18,
+          "team_id": null,
+          "user_id": 18,
+          "value": -10,
+          "date": "2026-05-01T18:26:37.171503Z"
+        }
+      ]
+    }
+  }
+}

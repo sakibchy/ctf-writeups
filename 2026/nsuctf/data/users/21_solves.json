@@ -1,0 +1,25 @@
+{
+  "success": true,
+  "data": [
+    {
+      "user": {
+        "id": 21,
+        "name": "Hasan Mohiuddin"
+      },
+      "type": "correct",
+      "challenge_id": 3,
+      "team": null,
+      "id": 350,
+      "challenge": {
+        "id": 3,
+        "value": 60,
+        "name": "Library Echo",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T11:43:16.210764+00:00"
+    }
+  ],
+  "meta": {
+    "count": 1
+  }
+}

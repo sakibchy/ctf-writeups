@@ -1,0 +1,47 @@
+{
+  "success": true,
+  "data": [
+    {
+      "date": "2026-05-01T14:16:17.621857+00:00",
+      "id": 46,
+      "icon": null,
+      "category": "hints",
+      "user": 3,
+      "value": 0,
+      "name": "Hint 15",
+      "team_id": null,
+      "team": null,
+      "user_id": 3,
+      "description": "Hint for Mischief Managed"
+    },
+    {
+      "date": "2026-05-01T13:36:45.852535+00:00",
+      "id": 29,
+      "icon": null,
+      "category": "hints",
+      "user": 3,
+      "value": 0,
+      "name": "Hint 5",
+      "team_id": null,
+      "team": null,
+      "user_id": 3,
+      "description": "Hint for Mischief Managed"
+    },
+    {
+      "date": "2026-05-01T13:36:32.267782+00:00",
+      "id": 28,
+      "icon": null,
+      "category": "hints",
+      "user": 3,
+      "value": 0,
+      "name": "Hint 4",
+      "team_id": null,
+      "team": null,
+      "user_id": 3,
+      "description": "Hint for Mischief Managed"
+    }
+  ],
+  "meta": {
+    "count": 3
+  }
+}

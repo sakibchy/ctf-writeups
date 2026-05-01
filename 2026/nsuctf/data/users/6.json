@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "data": {
+    "bracket_id": null,
+    "affiliation": null,
+    "oauth_id": null,
+    "fields": [
+      {
+        "field_id": 1,
+        "value": "01534404121",
+        "name": "Mobile Number",
+        "type": "text",
+        "description": ""
+      }
+    ],
+    "name": "BunnyWarlock",
+    "team_id": null,
+    "website": null,
+    "id": 6,
+    "country": null,
+    "place": "5th",
+    "score": 1940
+  }
+}

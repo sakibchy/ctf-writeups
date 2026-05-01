@@ -1,0 +1,246 @@
+{
+  "success": true,
+  "data": [
+    {
+      "user": {
+        "id": 3,
+        "name": "Basit03"
+      },
+      "type": "correct",
+      "challenge_id": 8,
+      "team": null,
+      "id": 645,
+      "challenge": {
+        "id": 8,
+        "value": 400,
+        "name": "The Half-Blood Relation",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T13:34:52.293722+00:00"
+    },
+    {
+      "user": {
+        "id": 3,
+        "name": "Basit03"
+      },
+      "type": "correct",
+      "challenge_id": 23,
+      "team": null,
+      "id": 642,
+      "challenge": {
+        "id": 23,
+        "value": 100,
+        "name": "Where?",
+        "category": "OSINT"
+      },
+      "date": "2026-05-01T13:33:30.141535+00:00"
+    },
+    {
+      "user": {
+        "id": 3,
+        "name": "Basit03"
+      },
+      "type": "correct",
+      "challenge_id": 14,
+      "team": null,
+      "id": 601,
+      "challenge": {
+        "id": 14,
+        "value": 70,
+        "name": "First Spell",
+        "category": "Reverse Engineering"
+      },
+      "date": "2026-05-01T13:20:38.196618+00:00"
+    },
+    {
+      "user": {
+        "id": 3,
+        "name": "Basit03"
+      },
+      "type": "correct",
+      "challenge_id": 6,
+      "team": null,
+      "id": 539,
+      "challenge": {
+        "id": 6,
+        "value": 200,
+        "name": "The Twin Wands",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T12:43:31.649938+00:00"
+    },
+    {
+      "user": {
+        "id": 3,
+        "name": "Basit03"
+      },
+      "type": "correct",
+      "challenge_id": 17,
+      "team": null,
+      "id": 431,
+      "challenge": {
+        "id": 17,
+        "value": 120,
+        "name": "Sharkkkkkkk",
+        "category": "Networking"
+      },
+      "date": "2026-05-01T12:16:22.952817+00:00"
+    },
+    {
+      "user": {
+        "id": 3,
+        "name": "Basit03"
+      },
+      "type": "correct",
+      "challenge_id": 16,
+      "team": null,
+      "id": 422,
+      "challenge": {
+        "id": 16,
+        "value": 100,
+        "name": "Sharkkkk",
+        "category": "Networking"
+      },
+      "date": "2026-05-01T12:12:36.644358+00:00"
+    },
+    {
+      "user": {
+        "id": 3,
+        "name": "Basit03"
+      },
+      "type": "correct",
+      "challenge_id": 9,
+      "team": null,
+      "id": 251,
+      "challenge": {
+        "id": 9,
+        "value": 150,
+        "name": "Courage",
+        "category": "OSINT"
+      },
+      "date": "2026-05-01T11:08:26.468911+00:00"
+    },
+    {
+      "user": {
+        "id": 3,
+        "name": "Basit03"
+      },
+      "type": "correct",
+      "challenge_id": 13,
+      "team": null,
+      "id": 225,
+      "challenge": {
+        "id": 13,
+        "value": 50,
+        "name": "Sharkk",
+        "category": "Networking"
+      },
+      "date": "2026-05-01T11:00:44.998818+00:00"
+    },
+    {
+      "user": {
+        "id": 3,
+        "name": "Basit03"
+      },
+      "type": "correct",
+      "challenge_id": 10,
+      "team": null,
+      "id": 177,
+      "challenge": {
+        "id": 10,
+        "value": 200,
+        "name": "Echoes of the Leaf",
+        "category": "OSINT"
+      },
+      "date": "2026-05-01T10:48:52.706273+00:00"
+    },
+    {
+      "user": {
+        "id": 3,
+        "name": "Basit03"
+      },
+      "type": "correct",
+      "challenge_id": 2,
+      "team": null,
+      "id": 60,
+      "challenge": {
+        "id": 2,
+        "value": 80,
+        "name": "The Ravenclaw Keyword",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T10:29:49.223324+00:00"
+    },
+    {
+      "user": {
+        "id": 3,
+        "name": "Basit03"
+      },
+      "type": "correct",
+      "challenge_id": 4,
+      "team": null,
+      "id": 52,
+      "challenge": {
+        "id": 4,
+        "value": 70,
+        "name": "Owl Post Delay",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T10:28:23.528087+00:00"
+    },
+    {
+      "user": {
+        "id": 3,
+        "name": "Basit03"
+      },
+      "type": "correct",
+      "challenge_id": 1,
+      "team": null,
+      "id": 26,
+      "challenge": {
+        "id": 1,
+        "value": 20,
+        "name": "Starting...",
+        "category": "Warm Up"
+      },
+      "date": "2026-05-01T10:24:13.694924+00:00"
+    },
+    {
+      "user": {
+        "id": 3,
+        "name": "Basit03"
+      },
+      "type": "correct",
+      "challenge_id": 3,
+      "team": null,
+      "id": 21,
+      "challenge": {
+        "id": 3,
+        "value": 60,
+        "name": "Library Echo",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T10:23:59.075040+00:00"
+    },
+    {
+      "user": {
+        "id": 3,
+        "name": "Basit03"
+      },
+      "type": "correct",
+      "challenge_id": 7,
+      "team": null,
+      "id": 17,
+      "challenge": {
+        "id": 7,
+        "value": 150,
+        "name": "View from the room",
+        "category": "OSINT"
+      },
+      "date": "2026-05-01T10:22:42.457975+00:00"
+    }
+  ],
+  "meta": {
+    "count": 14
+  }
+}

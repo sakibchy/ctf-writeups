@@ -1,0 +1,93 @@
+{
+  "success": true,
+  "data": [
+    {
+      "user": {
+        "id": 17,
+        "name": "Riadh"
+      },
+      "type": "correct",
+      "challenge_id": 23,
+      "team": null,
+      "id": 667,
+      "challenge": {
+        "id": 23,
+        "value": 100,
+        "name": "Where?",
+        "category": "OSINT"
+      },
+      "date": "2026-05-01T13:44:46.788215+00:00"
+    },
+    {
+      "user": {
+        "id": 17,
+        "name": "Riadh"
+      },
+      "type": "correct",
+      "challenge_id": 9,
+      "team": null,
+      "id": 606,
+      "challenge": {
+        "id": 9,
+        "value": 150,
+        "name": "Courage",
+        "category": "OSINT"
+      },
+      "date": "2026-05-01T13:21:14.517641+00:00"
+    },
+    {
+      "user": {
+        "id": 17,
+        "name": "Riadh"
+      },
+      "type": "correct",
+      "challenge_id": 8,
+      "team": null,
+      "id": 567,
+      "challenge": {
+        "id": 8,
+        "value": 400,
+        "name": "The Half-Blood Relation",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T13:09:48.854853+00:00"
+    },
+    {
+      "user": {
+        "id": 17,
+        "name": "Riadh"
+      },
+      "type": "correct",
+      "challenge_id": 2,
+      "team": null,
+      "id": 239,
+      "challenge": {
+        "id": 2,
+        "value": 80,
+        "name": "The Ravenclaw Keyword",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T11:04:06.451388+00:00"
+    },
+    {
+      "user": {
+        "id": 17,
+        "name": "Riadh"
+      },
+      "type": "correct",
+      "challenge_id": 3,
+      "team": null,
+      "id": 115,
+      "challenge": {
+        "id": 3,
+        "value": 60,
+        "name": "Library Echo",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T10:38:20.664924+00:00"
+    }
+  ],
+  "meta": {
+    "count": 5
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "data": {
+    "bracket_id": null,
+    "affiliation": null,
+    "oauth_id": null,
+    "fields": [
+      {
+        "field_id": 1,
+        "value": "01875578874",
+        "name": "Mobile Number",
+        "type": "text",
+        "description": ""
+      }
+    ],
+    "name": "Fardin Sarker",
+    "team_id": null,
+    "website": null,
+    "id": 16,
+    "country": null,
+    "place": "11th",
+    "score": 1550
+  }
+}

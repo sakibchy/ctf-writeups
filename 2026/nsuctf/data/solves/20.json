@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "data": [
+    {
+      "account_id": 4,
+      "name": "Copperfield",
+      "date": "2026-05-01T14:11:31.055431Z",
+      "account_url": "/users/4"
+    },
+    {
+      "account_id": 5,
+      "name": "Sakibx",
+      "date": "2026-05-01T15:05:09.772966Z",
+      "account_url": "/users/5"
+    },
+    {
+      "account_id": 2,
+      "name": "raf66",
+      "date": "2026-05-01T15:27:24.921585Z",
+      "account_url": "/users/2"
+    },
+    {
+      "account_id": 7,
+      "name": "Rishat",
+      "date": "2026-05-01T15:27:27.353360Z",
+      "account_url": "/users/7"
+    }
+  ]
+}

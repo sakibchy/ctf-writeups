@@ -1,0 +1,11 @@
+{
+  "success": true,
+  "data": {
+    "title": "Hint",
+    "cost": 15,
+    "challenge_id": 8,
+    "type": "standard",
+    "id": 1,
+    "challenge": 8
+  }
+}

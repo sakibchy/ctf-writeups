@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "data": {
+    "bracket_id": null,
+    "affiliation": null,
+    "oauth_id": null,
+    "fields": [
+      {
+        "field_id": 1,
+        "value": "01788594010",
+        "name": "Mobile Number",
+        "type": "text",
+        "description": ""
+      }
+    ],
+    "name": "test",
+    "team_id": null,
+    "website": null,
+    "id": 22,
+    "country": null,
+    "place": null,
+    "score": 0
+  }
+}

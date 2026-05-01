@@ -1,0 +1,229 @@
+{
+  "success": true,
+  "data": [
+    {
+      "user": {
+        "id": 18,
+        "name": "FATNAZ"
+      },
+      "type": "correct",
+      "challenge_id": 18,
+      "team": null,
+      "id": 781,
+      "challenge": {
+        "id": 18,
+        "value": 100,
+        "name": "Apa\u2019s Last Slogan",
+        "category": "Reverse Engineering"
+      },
+      "date": "2026-05-01T14:32:19.454982+00:00"
+    },
+    {
+      "user": {
+        "id": 18,
+        "name": "FATNAZ"
+      },
+      "type": "correct",
+      "challenge_id": 14,
+      "team": null,
+      "id": 693,
+      "challenge": {
+        "id": 14,
+        "value": 70,
+        "name": "First Spell",
+        "category": "Reverse Engineering"
+      },
+      "date": "2026-05-01T13:51:52.588069+00:00"
+    },
+    {
+      "user": {
+        "id": 18,
+        "name": "FATNAZ"
+      },
+      "type": "correct",
+      "challenge_id": 8,
+      "team": null,
+      "id": 617,
+      "challenge": {
+        "id": 8,
+        "value": 400,
+        "name": "The Half-Blood Relation",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T13:23:32.414271+00:00"
+    },
+    {
+      "user": {
+        "id": 18,
+        "name": "FATNAZ"
+      },
+      "type": "correct",
+      "challenge_id": 23,
+      "team": null,
+      "id": 615,
+      "challenge": {
+        "id": 23,
+        "value": 100,
+        "name": "Where?",
+        "category": "OSINT"
+      },
+      "date": "2026-05-01T13:23:02.536422+00:00"
+    },
+    {
+      "user": {
+        "id": 18,
+        "name": "FATNAZ"
+      },
+      "type": "correct",
+      "challenge_id": 6,
+      "team": null,
+      "id": 541,
+      "challenge": {
+        "id": 6,
+        "value": 200,
+        "name": "The Twin Wands",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T12:47:40.726040+00:00"
+    },
+    {
+      "user": {
+        "id": 18,
+        "name": "FATNAZ"
+      },
+      "type": "correct",
+      "challenge_id": 13,
+      "team": null,
+      "id": 439,
+      "challenge": {
+        "id": 13,
+        "value": 50,
+        "name": "Sharkk",
+        "category": "Networking"
+      },
+      "date": "2026-05-01T12:17:29.164414+00:00"
+    },
+    {
+      "user": {
+        "id": 18,
+        "name": "FATNAZ"
+      },
+      "type": "correct",
+      "challenge_id": 10,
+      "team": null,
+      "id": 303,
+      "challenge": {
+        "id": 10,
+        "value": 200,
+        "name": "Echoes of the Leaf",
+        "category": "OSINT"
+      },
+      "date": "2026-05-01T11:25:00.664408+00:00"
+    },
+    {
+      "user": {
+        "id": 18,
+        "name": "FATNAZ"
+      },
+      "type": "correct",
+      "challenge_id": 9,
+      "team": null,
+      "id": 267,
+      "challenge": {
+        "id": 9,
+        "value": 150,
+        "name": "Courage",
+        "category": "OSINT"
+      },
+      "date": "2026-05-01T11:12:53.079992+00:00"
+    },
+    {
+      "user": {
+        "id": 18,
+        "name": "FATNAZ"
+      },
+      "type": "correct",
+      "challenge_id": 4,
+      "team": null,
+      "id": 206,
+      "challenge": {
+        "id": 4,
+        "value": 70,
+        "name": "Owl Post Delay",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T10:53:41.147127+00:00"
+    },
+    {
+      "user": {
+        "id": 18,
+        "name": "FATNAZ"
+      },
+      "type": "correct",
+      "challenge_id": 3,
+      "team": null,
+      "id": 182,
+      "challenge": {
+        "id": 3,
+        "value": 60,
+        "name": "Library Echo",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T10:49:41.668057+00:00"
+    },
+    {
+      "user": {
+        "id": 18,
+        "name": "FATNAZ"
+      },
+      "type": "correct",
+      "challenge_id": 2,
+      "team": null,
+      "id": 170,
+      "challenge": {
+        "id": 2,
+        "value": 80,
+        "name": "The Ravenclaw Keyword",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T10:47:48.551507+00:00"
+    },
+    {
+      "user": {
+        "id": 18,
+        "name": "FATNAZ"
+      },
+      "type": "correct",
+      "challenge_id": 7,
+      "team": null,
+      "id": 153,
+      "challenge": {
+        "id": 7,
+        "value": 150,
+        "name": "View from the room",
+        "category": "OSINT"
+      },
+      "date": "2026-05-01T10:44:13.284222+00:00"
+    },
+    {
+      "user": {
+        "id": 18,
+        "name": "FATNAZ"
+      },
+      "type": "correct",
+      "challenge_id": 1,
+      "team": null,
+      "id": 16,
+      "challenge": {
+        "id": 1,
+        "value": 20,
+        "name": "Starting...",
+        "category": "Warm Up"
+      },
+      "date": "2026-05-01T10:22:12.075735+00:00"
+    }
+  ],
+  "meta": {
+    "count": 13
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "success": true,
+  "data": [
+    {
+      "user": {
+        "id": 9,
+        "name": "Ahnaf"
+      },
+      "type": "correct",
+      "challenge_id": 8,
+      "team": null,
+      "id": 802,
+      "challenge": {
+        "id": 8,
+        "value": 400,
+        "name": "The Half-Blood Relation",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T14:40:37.487587+00:00"
+    },
+    {
+      "user": {
+        "id": 9,
+        "name": "Ahnaf"
+      },
+      "type": "correct",
+      "challenge_id": 23,
+      "team": null,
+      "id": 785,
+      "challenge": {
+        "id": 23,
+        "value": 100,
+        "name": "Where?",
+        "category": "OSINT"
+      },
+      "date": "2026-05-01T14:34:15.061380+00:00"
+    },
+    {
+      "user": {
+        "id": 9,
+        "name": "Ahnaf"
+      },
+      "type": "correct",
+      "challenge_id": 6,
+      "team": null,
+      "id": 546,
+      "challenge": {
+        "id": 6,
+        "value": 200,
+        "name": "The Twin Wands",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T12:57:40.366315+00:00"
+    },
+    {
+      "user": {
+        "id": 9,
+        "name": "Ahnaf"
+      },
+      "type": "correct",
+      "challenge_id": 10,
+      "team": null,
+      "id": 443,
+      "challenge": {
+        "id": 10,
+        "value": 200,
+        "name": "Echoes of the Leaf",
+        "category": "OSINT"
+      },
+      "date": "2026-05-01T12:18:37.953821+00:00"
+    },
+    {
+      "user": {
+        "id": 9,
+        "name": "Ahnaf"
+      },
+      "type": "correct",
+      "challenge_id": 18,
+      "team": null,
+      "id": 316,
+      "challenge": {
+        "id": 18,
+        "value": 100,
+        "name": "Apa\u2019s Last Slogan",
+        "category": "Reverse Engineering"
+      },
+      "date": "2026-05-01T11:28:04.902762+00:00"
+    },
+    {
+      "user": {
+        "id": 9,
+        "name": "Ahnaf"
+      },
+      "type": "correct",
+      "challenge_id": 13,
+      "team": null,
+      "id": 270,
+      "challenge": {
+        "id": 13,
+        "value": 50,
+        "name": "Sharkk",
+        "category": "Networking"
+      },
+      "date": "2026-05-01T11:13:06.928907+00:00"
+    },
+    {
+      "user": {
+        "id": 9,
+        "name": "Ahnaf"
+      },
+      "type": "correct",
+      "challenge_id": 14,
+      "team": null,
+      "id": 254,
+      "challenge": {
+        "id": 14,
+        "value": 70,
+        "name": "First Spell",
+        "category": "Reverse Engineering"
+      },
+      "date": "2026-05-01T11:10:00.180030+00:00"
+    },
+    {
+      "user": {
+        "id": 9,
+        "name": "Ahnaf"
+      },
+      "type": "correct",
+      "challenge_id": 9,
+      "team": null,
+      "id": 209,
+      "challenge": {
+        "id": 9,
+        "value": 150,
+        "name": "Courage",
+        "category": "OSINT"
+      },
+      "date": "2026-05-01T10:53:54.745312+00:00"
+    },
+    {
+      "user": {
+        "id": 9,
+        "name": "Ahnaf"
+      },
+      "type": "correct",
+      "challenge_id": 2,
+      "team": null,
+      "id": 45,
+      "challenge": {
+        "id": 2,
+        "value": 80,
+        "name": "The Ravenclaw Keyword",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T10:27:27.607900+00:00"
+    },
+    {
+      "user": {
+        "id": 9,
+        "name": "Ahnaf"
+      },
+      "type": "correct",
+      "challenge_id": 4,
+      "team": null,
+      "id": 24,
+      "challenge": {
+        "id": 4,
+        "value": 70,
+        "name": "Owl Post Delay",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T10:24:06.884382+00:00"
+    },
+    {
+      "user": {
+        "id": 9,
+        "name": "Ahnaf"
+      },
+      "type": "correct",
+      "challenge_id": 3,
+      "team": null,
+      "id": 12,
+      "challenge": {
+        "id": 3,
+        "value": 60,
+        "name": "Library Echo",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T10:21:43.735921+00:00"
+    },
+    {
+      "user": {
+        "id": 9,
+        "name": "Ahnaf"
+      },
+      "type": "correct",
+      "challenge_id": 1,
+      "team": null,
+      "id": 10,
+      "challenge": {
+        "id": 1,
+        "value": 20,
+        "name": "Starting...",
+        "category": "Warm Up"
+      },
+      "date": "2026-05-01T10:20:02.575977+00:00"
+    },
+    {
+      "user": {
+        "id": 9,
+        "name": "Ahnaf"
+      },
+      "type": "correct",
+      "challenge_id": 7,
+      "team": null,
+      "id": 6,
+      "challenge": {
+        "id": 7,
+        "value": 150,
+        "name": "View from the room",
+        "category": "OSINT"
+      },
+      "date": "2026-05-01T10:18:50.615662+00:00"
+    }
+  ],
+  "meta": {
+    "count": 13
+  }
+}

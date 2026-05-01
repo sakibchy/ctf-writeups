@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "data": [
+    {
+      "user": {
+        "id": 13,
+        "name": "Atik"
+      },
+      "type": "correct",
+      "challenge_id": 23,
+      "team": null,
+      "id": 844,
+      "challenge": {
+        "id": 23,
+        "value": 100,
+        "name": "Where?",
+        "category": "OSINT"
+      },
+      "date": "2026-05-01T15:16:08.121372+00:00"
+    },
+    {
+      "user": {
+        "id": 13,
+        "name": "Atik"
+      },
+      "type": "correct",
+      "challenge_id": 1,
+      "team": null,
+      "id": 839,
+      "challenge": {
+        "id": 1,
+        "value": 20,
+        "name": "Starting...",
+        "category": "Warm Up"
+      },
+      "date": "2026-05-01T15:13:35.688700+00:00"
+    }
+  ],
+  "meta": {
+    "count": 2
+  }
+}

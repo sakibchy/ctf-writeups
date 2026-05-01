@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "data": {
+    "bracket_id": null,
+    "affiliation": null,
+    "oauth_id": null,
+    "fields": [
+      {
+        "field_id": 1,
+        "value": "01728097665",
+        "name": "Mobile Number",
+        "type": "text",
+        "description": ""
+      }
+    ],
+    "name": "Monarch",
+    "team_id": null,
+    "website": null,
+    "id": 14,
+    "country": null,
+    "place": "8th",
+    "score": 1650
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "data": {
+    "bracket_id": null,
+    "affiliation": "North South University ",
+    "oauth_id": null,
+    "fields": [
+      {
+        "field_id": 1,
+        "value": "01729194841",
+        "name": "Mobile Number",
+        "type": "text",
+        "description": ""
+      }
+    ],
+    "name": "Ahnaf",
+    "team_id": null,
+    "website": null,
+    "id": 9,
+    "country": "BD",
+    "place": "9th",
+    "score": 1650
+  }
+}

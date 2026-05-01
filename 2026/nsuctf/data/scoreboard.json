@@ -1,0 +1,225 @@
+{
+  "success": true,
+  "data": [
+    {
+      "pos": 1,
+      "account_id": 5,
+      "account_url": "/users/5",
+      "account_type": "user",
+      "oauth_id": null,
+      "name": "Sakibx",
+      "score": 2955,
+      "bracket_id": null,
+      "bracket_name": null
+    },
+    {
+      "pos": 2,
+      "account_id": 2,
+      "account_url": "/users/2",
+      "account_type": "user",
+      "oauth_id": null,
+      "name": "raf66",
+      "score": 2290,
+      "bracket_id": null,
+      "bracket_name": null
+    },
+    {
+      "pos": 3,
+      "account_id": 4,
+      "account_url": "/users/4",
+      "account_type": "user",
+      "oauth_id": null,
+      "name": "Copperfield",
+      "score": 2285,
+      "bracket_id": null,
+      "bracket_name": null
+    },
+    {
+      "pos": 4,
+      "account_id": 7,
+      "account_url": "/users/7",
+      "account_type": "user",
+      "oauth_id": null,
+      "name": "Rishat",
+      "score": 2200,
+      "bracket_id": null,
+      "bracket_name": null
+    },
+    {
+      "pos": 5,
+      "account_id": 6,
+      "account_url": "/users/6",
+      "account_type": "user",
+      "oauth_id": null,
+      "name": "BunnyWarlock",
+      "score": 1940,
+      "bracket_id": null,
+      "bracket_name": null
+    },
+    {
+      "pos": 6,
+      "account_id": 11,
+      "account_url": "/users/11",
+      "account_type": "user",
+      "oauth_id": null,
+      "name": "Toha764",
+      "score": 1935,
+      "bracket_id": null,
+      "bracket_name": null
+    },
+    {
+      "pos": 7,
+      "account_id": 3,
+      "account_url": "/users/3",
+      "account_type": "user",
+      "oauth_id": null,
+      "name": "Basit03",
+      "score": 1770,
+      "bracket_id": null,
+      "bracket_name": null
+    },
+    {
+      "pos": 8,
+      "account_id": 14,
+      "account_url": "/users/14",
+      "account_type": "user",
+      "oauth_id": null,
+      "name": "Monarch",
+      "score": 1650,
+      "bracket_id": null,
+      "bracket_name": null
+    },
+    {
+      "pos": 9,
+      "account_id": 9,
+      "account_url": "/users/9",
+      "account_type": "user",
+      "oauth_id": null,
+      "name": "Ahnaf",
+      "score": 1650,
+      "bracket_id": null,
+      "bracket_name": null
+    },
+    {
+      "pos": 10,
+      "account_id": 18,
+      "account_url": "/users/18",
+      "account_type": "user",
+      "oauth_id": null,
+      "name": "FATNAZ",
+      "score": 1630,
+      "bracket_id": null,
+      "bracket_name": null
+    },
+    {
+      "pos": 11,
+      "account_id": 16,
+      "account_url": "/users/16",
+      "account_type": "user",
+      "oauth_id": null,
+      "name": "Fardin Sarker",
+      "score": 1550,
+      "bracket_id": null,
+      "bracket_name": null
+    },
+    {
+      "pos": 12,
+      "account_id": 19,
+      "account_url": "/users/19",
+      "account_type": "user",
+      "oauth_id": null,
+      "name": "farhan",
+      "score": 1405,
+      "bracket_id": null,
+      "bracket_name": null
+    },
+    {
+      "pos": 13,
+      "account_id": 8,
+      "account_url": "/users/8",
+      "account_type": "user",
+      "oauth_id": null,
+      "name": "N4G1B",
+      "score": 1370,
+      "bracket_id": null,
+      "bracket_name": null
+    },
+    {
+      "pos": 14,
+      "account_id": 12,
+      "account_url": "/users/12",
+      "account_type": "user",
+      "oauth_id": null,
+      "name": "Speaker",
+      "score": 1350,
+      "bracket_id": null,
+      "bracket_name": null
+    },
+    {
+      "pos": 15,
+      "account_id": 15,
+      "account_url": "/users/15",
+      "account_type": "user",
+      "oauth_id": null,
+      "name": "fahimhasan",
+      "score": 800,
+      "bracket_id": null,
+      "bracket_name": null
+    },
+    {
+      "pos": 16,
+      "account_id": 17,
+      "account_url": "/users/17",
+      "account_type": "user",
+      "oauth_id": null,
+      "name": "Riadh",
+      "score": 775,
+      "bracket_id": null,
+      "bracket_name": null
+    },
+    {
+      "pos": 17,
+      "account_id": 10,
+      "account_url": "/users/10",
+      "account_type": "user",
+      "oauth_id": null,
+      "name": "Afrin Zaman",
+      "score": 450,
+      "bracket_id": null,
+      "bracket_name": null
+    },
+    {
+      "pos": 18,
+      "account_id": 20,
+      "account_url": "/users/20",
+      "account_type": "user",
+      "oauth_id": null,
+      "name": "araf",
+      "score": 230,
+      "bracket_id": null,
+      "bracket_name": null
+    },
+    {
+      "pos": 19,
+      "account_id": 13,
+      "account_url": "/users/13",
+      "account_type": "user",
+      "oauth_id": null,
+      "name": "Atik",
+      "score": 120,
+      "bracket_id": null,
+      "bracket_name": null
+    },
+    {
+      "pos": 20,
+      "account_id": 21,
+      "account_url": "/users/21",
+      "account_type": "user",
+      "oauth_id": null,
+      "name": "Hasan Mohiuddin",
+      "score": 45,
+      "bracket_id": null,
+      "bracket_name": null
+    }
+  ]
+}

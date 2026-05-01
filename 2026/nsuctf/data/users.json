@@ -1,0 +1,414 @@
+{
+  "meta": {
+    "pagination": {
+      "page": 1,
+      "next": null,
+      "prev": null,
+      "pages": 1,
+      "per_page": 50,
+      "total": 21
+    }
+  },
+  "success": true,
+  "data": [
+    {
+      "bracket_id": null,
+      "affiliation": "NSU",
+      "oauth_id": null,
+      "fields": [
+        {
+          "field_id": 1,
+          "value": "01325726668",
+          "name": "Mobile Number",
+          "type": "text",
+          "description": ""
+        }
+      ],
+      "name": "raf66",
+      "team_id": null,
+      "website": null,
+      "id": 2,
+      "country": null
+    },
+    {
+      "bracket_id": null,
+      "affiliation": "North South University ",
+      "oauth_id": null,
+      "fields": [
+        {
+          "field_id": 1,
+          "value": "01718133801",
+          "name": "Mobile Number",
+          "type": "text",
+          "description": ""
+        }
+      ],
+      "name": "Basit03",
+      "team_id": null,
+      "website": null,
+      "id": 3,
+      "country": "BD"
+    },
+    {
+      "bracket_id": null,
+      "affiliation": "NSU",
+      "oauth_id": null,
+      "fields": [
+        {
+          "field_id": 1,
+          "value": "01862498828",
+          "name": "Mobile Number",
+          "type": "text",
+          "description": ""
+        }
+      ],
+      "name": "Copperfield",
+      "team_id": null,
+      "website": null,
+      "id": 4,
+      "country": "BD"
+    },
+    {
+      "bracket_id": null,
+      "affiliation": "NSU",
+      "oauth_id": null,
+      "fields": [
+        {
+          "field_id": 1,
+          "value": "01841516273",
+          "name": "Mobile Number",
+          "type": "text",
+          "description": ""
+        }
+      ],
+      "name": "Sakibx",
+      "team_id": null,
+      "website": "https://news.rr.nihalnavath.com/posts/PRIME-47ede898",
+      "id": 5,
+      "country": "BD"
+    },
+    {
+      "bracket_id": null,
+      "affiliation": null,
+      "oauth_id": null,
+      "fields": [
+        {
+          "field_id": 1,
+          "value": "01534404121",
+          "name": "Mobile Number",
+          "type": "text",
+          "description": ""
+        }
+      ],
+      "name": "BunnyWarlock",
+      "team_id": null,
+      "website": null,
+      "id": 6,
+      "country": null
+    },
+    {
+      "bracket_id": null,
+      "affiliation": "NSU",
+      "oauth_id": null,
+      "fields": [
+        {
+          "field_id": 1,
+          "value": "01799603087",
+          "name": "Mobile Number",
+          "type": "text",
+          "description": ""
+        }
+      ],
+      "name": "Rishat",
+      "team_id": null,
+      "website": null,
+      "id": 7,
+      "country": null
+    },
+    {
+      "bracket_id": null,
+      "affiliation": "NSU",
+      "oauth_id": null,
+      "fields": [
+        {
+          "field_id": 1,
+          "value": "01886986778",
+          "name": "Mobile Number",
+          "type": "text",
+          "description": ""
+        }
+      ],
+      "name": "N4G1B",
+      "team_id": null,
+      "website": "https://www.northsouth.edu/",
+      "id": 8,
+      "country": "BD"
+    },
+    {
+      "bracket_id": null,
+      "affiliation": "North South University ",
+      "oauth_id": null,
+      "fields": [
+        {
+          "field_id": 1,
+          "value": "01729194841",
+          "name": "Mobile Number",
+          "type": "text",
+          "description": ""
+        }
+      ],
+      "name": "Ahnaf",
+      "team_id": null,
+      "website": null,
+      "id": 9,
+      "country": "BD"
+    },
+    {
+      "bracket_id": null,
+      "affiliation": null,
+      "oauth_id": null,
+      "fields": [
+        {
+          "field_id": 1,
+          "value": "01343187335",
+          "name": "Mobile Number",
+          "type": "text",
+          "description": ""
+        }
+      ],
+      "name": "Afrin Zaman",
+      "team_id": null,
+      "website": null,
+      "id": 10,
+      "country": "BD"
+    },
+    {
+      "bracket_id": null,
+      "affiliation": "NSU",
+      "oauth_id": null,
+      "fields": [
+        {
+          "field_id": 1,
+          "value": "01633014952",
+          "name": "Mobile Number",
+          "type": "text",
+          "description": ""
+        }
+      ],
+      "name": "Toha764",
+      "team_id": null,
+      "website": null,
+      "id": 11,
+      "country": "BD"
+    },
+    {
+      "bracket_id": null,
+      "affiliation": "NSU",
+      "oauth_id": null,
+      "fields": [
+        {
+          "field_id": 1,
+          "value": "01989957808",
+          "name": "Mobile Number",
+          "type": "text",
+          "description": ""
+        }
+      ],
+      "name": "Speaker",
+      "team_id": null,
+      "website": null,
+      "id": 12,
+      "country": "BD"
+    },
+    {
+      "bracket_id": null,
+      "affiliation": null,
+      "oauth_id": null,
+      "fields": [
+        {
+          "field_id": 1,
+          "value": "0123456789",
+          "name": "Mobile Number",
+          "type": "text",
+          "description": ""
+        }
+      ],
+      "name": "Atik",
+      "team_id": null,
+      "website": null,
+      "id": 13,
+      "country": null
+    },
+    {
+      "bracket_id": null,
+      "affiliation": null,
+      "oauth_id": null,
+      "fields": [
+        {
+          "field_id": 1,
+          "value": "01728097665",
+          "name": "Mobile Number",
+          "type": "text",
+          "description": ""
+        }
+      ],
+      "name": "Monarch",
+      "team_id": null,
+      "website": null,
+      "id": 14,
+      "country": null
+    },
+    {
+      "bracket_id": null,
+      "affiliation": "NSU",
+      "oauth_id": null,
+      "fields": [
+        {
+          "field_id": 1,
+          "value": "01307258405",
+          "name": "Mobile Number",
+          "type": "text",
+          "description": ""
+        }
+      ],
+      "name": "fahimhasan",
+      "team_id": null,
+      "website": null,
+      "id": 15,
+      "country": "BD"
+    },
+    {
+      "bracket_id": null,
+      "affiliation": null,
+      "oauth_id": null,
+      "fields": [
+        {
+          "field_id": 1,
+          "value": "01875578874",
+          "name": "Mobile Number",
+          "type": "text",
+          "description": ""
+        }
+      ],
+      "name": "Fardin Sarker",
+      "team_id": null,
+      "website": null,
+      "id": 16,
+      "country": null
+    },
+    {
+      "bracket_id": null,
+      "affiliation": null,
+      "oauth_id": null,
+      "fields": [
+        {
+          "field_id": 1,
+          "value": "+8801304047624",
+          "name": "Mobile Number",
+          "type": "text",
+          "description": ""
+        }
+      ],
+      "name": "Riadh",
+      "team_id": null,
+      "website": null,
+      "id": 17,
+      "country": null
+    },
+    {
+      "bracket_id": null,
+      "affiliation": null,
+      "oauth_id": null,
+      "fields": [
+        {
+          "field_id": 1,
+          "value": "01934477532",
+          "name": "Mobile Number",
+          "type": "text",
+          "description": ""
+        }
+      ],
+      "name": "FATNAZ",
+      "team_id": null,
+      "website": null,
+      "id": 18,
+      "country": null
+    },
+    {
+      "bracket_id": null,
+      "affiliation": "NSU",
+      "oauth_id": null,
+      "fields": [
+        {
+          "field_id": 1,
+          "value": "01931104262",
+          "name": "Mobile Number",
+          "type": "text",
+          "description": ""
+        }
+      ],
+      "name": "farhan",
+      "team_id": null,
+      "website": null,
+      "id": 19,
+      "country": "BD"
+    },
+    {
+      "bracket_id": null,
+      "affiliation": null,
+      "oauth_id": null,
+      "fields": [
+        {
+          "field_id": 1,
+          "value": "01521540827",
+          "name": "Mobile Number",
+          "type": "text",
+          "description": ""
+        }
+      ],
+      "name": "araf",
+      "team_id": null,
+      "website": null,
+      "id": 20,
+      "country": null
+    },
+    {
+      "bracket_id": null,
+      "affiliation": null,
+      "oauth_id": null,
+      "fields": [
+        {
+          "field_id": 1,
+          "value": "01401310707",
+          "name": "Mobile Number",
+          "type": "text",
+          "description": ""
+        }
+      ],
+      "name": "Hasan Mohiuddin",
+      "team_id": null,
+      "website": null,
+      "id": 21,
+      "country": null
+    },
+    {
+      "bracket_id": null,
+      "affiliation": null,
+      "oauth_id": null,
+      "fields": [
+        {
+          "field_id": 1,
+          "value": "01788594010",
+          "name": "Mobile Number",
+          "type": "text",
+          "description": ""
+        }
+      ],
+      "name": "test",
+      "team_id": null,
+      "website": null,
+      "id": 22,
+      "country": null
+    }
+  ]
+}

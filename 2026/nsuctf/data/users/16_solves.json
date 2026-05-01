@@ -1,0 +1,195 @@
+{
+  "success": true,
+  "data": [
+    {
+      "user": {
+        "id": 16,
+        "name": "Fardin Sarker"
+      },
+      "type": "correct",
+      "challenge_id": 15,
+      "team": null,
+      "id": 777,
+      "challenge": {
+        "id": 15,
+        "value": 170,
+        "name": "Again Archive!",
+        "category": "Web hacking"
+      },
+      "date": "2026-05-01T14:29:42.731900+00:00"
+    },
+    {
+      "user": {
+        "id": 16,
+        "name": "Fardin Sarker"
+      },
+      "type": "correct",
+      "challenge_id": 11,
+      "team": null,
+      "id": 757,
+      "challenge": {
+        "id": 11,
+        "value": 120,
+        "name": "Admin",
+        "category": "Web hacking"
+      },
+      "date": "2026-05-01T14:18:44.244631+00:00"
+    },
+    {
+      "user": {
+        "id": 16,
+        "name": "Fardin Sarker"
+      },
+      "type": "correct",
+      "challenge_id": 23,
+      "team": null,
+      "id": 655,
+      "challenge": {
+        "id": 23,
+        "value": 100,
+        "name": "Where?",
+        "category": "OSINT"
+      },
+      "date": "2026-05-01T13:39:15.278909+00:00"
+    },
+    {
+      "user": {
+        "id": 16,
+        "name": "Fardin Sarker"
+      },
+      "type": "correct",
+      "challenge_id": 8,
+      "team": null,
+      "id": 622,
+      "challenge": {
+        "id": 8,
+        "value": 400,
+        "name": "The Half-Blood Relation",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T13:23:52.946621+00:00"
+    },
+    {
+      "user": {
+        "id": 16,
+        "name": "Fardin Sarker"
+      },
+      "type": "correct",
+      "challenge_id": 6,
+      "team": null,
+      "id": 607,
+      "challenge": {
+        "id": 6,
+        "value": 200,
+        "name": "The Twin Wands",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T13:21:16.330808+00:00"
+    },
+    {
+      "user": {
+        "id": 16,
+        "name": "Fardin Sarker"
+      },
+      "type": "correct",
+      "challenge_id": 2,
+      "team": null,
+      "id": 362,
+      "challenge": {
+        "id": 2,
+        "value": 80,
+        "name": "The Ravenclaw Keyword",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T11:45:19.316274+00:00"
+    },
+    {
+      "user": {
+        "id": 16,
+        "name": "Fardin Sarker"
+      },
+      "type": "correct",
+      "challenge_id": 4,
+      "team": null,
+      "id": 352,
+      "challenge": {
+        "id": 4,
+        "value": 70,
+        "name": "Owl Post Delay",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T11:43:38.262953+00:00"
+    },
+    {
+      "user": {
+        "id": 16,
+        "name": "Fardin Sarker"
+      },
+      "type": "correct",
+      "challenge_id": 10,
+      "team": null,
+      "id": 293,
+      "challenge": {
+        "id": 10,
+        "value": 200,
+        "name": "Echoes of the Leaf",
+        "category": "OSINT"
+      },
+      "date": "2026-05-01T11:21:28.742289+00:00"
+    },
+    {
+      "user": {
+        "id": 16,
+        "name": "Fardin Sarker"
+      },
+      "type": "correct",
+      "challenge_id": 9,
+      "team": null,
+      "id": 213,
+      "challenge": {
+        "id": 9,
+        "value": 150,
+        "name": "Courage",
+        "category": "OSINT"
+      },
+      "date": "2026-05-01T10:55:57.789830+00:00"
+    },
+    {
+      "user": {
+        "id": 16,
+        "name": "Fardin Sarker"
+      },
+      "type": "correct",
+      "challenge_id": 3,
+      "team": null,
+      "id": 174,
+      "challenge": {
+        "id": 3,
+        "value": 60,
+        "name": "Library Echo",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T10:48:16.583392+00:00"
+    },
+    {
+      "user": {
+        "id": 16,
+        "name": "Fardin Sarker"
+      },
+      "type": "correct",
+      "challenge_id": 1,
+      "team": null,
+      "id": 11,
+      "challenge": {
+        "id": 1,
+        "value": 20,
+        "name": "Starting...",
+        "category": "Warm Up"
+      },
+      "date": "2026-05-01T10:21:14.019014+00:00"
+    }
+  ],
+  "meta": {
+    "count": 11
+  }
+}

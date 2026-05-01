@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "data": {
+    "bracket_id": null,
+    "affiliation": null,
+    "oauth_id": null,
+    "fields": [
+      {
+        "field_id": 1,
+        "value": "01343187335",
+        "name": "Mobile Number",
+        "type": "text",
+        "description": ""
+      }
+    ],
+    "name": "Afrin Zaman",
+    "team_id": null,
+    "website": null,
+    "id": 10,
+    "country": "BD",
+    "place": "17th",
+    "score": 450
+  }
+}

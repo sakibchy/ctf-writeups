@@ -1,0 +1,93 @@
+{
+  "success": true,
+  "data": [
+    {
+      "user": {
+        "id": 10,
+        "name": "Afrin Zaman"
+      },
+      "type": "correct",
+      "challenge_id": 23,
+      "team": null,
+      "id": 683,
+      "challenge": {
+        "id": 23,
+        "value": 100,
+        "name": "Where?",
+        "category": "OSINT"
+      },
+      "date": "2026-05-01T13:48:46.624200+00:00"
+    },
+    {
+      "user": {
+        "id": 10,
+        "name": "Afrin Zaman"
+      },
+      "type": "correct",
+      "challenge_id": 6,
+      "team": null,
+      "id": 571,
+      "challenge": {
+        "id": 6,
+        "value": 200,
+        "name": "The Twin Wands",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T13:12:32.406245+00:00"
+    },
+    {
+      "user": {
+        "id": 10,
+        "name": "Afrin Zaman"
+      },
+      "type": "correct",
+      "challenge_id": 4,
+      "team": null,
+      "id": 397,
+      "challenge": {
+        "id": 4,
+        "value": 70,
+        "name": "Owl Post Delay",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T12:03:28.217637+00:00"
+    },
+    {
+      "user": {
+        "id": 10,
+        "name": "Afrin Zaman"
+      },
+      "type": "correct",
+      "challenge_id": 1,
+      "team": null,
+      "id": 165,
+      "challenge": {
+        "id": 1,
+        "value": 20,
+        "name": "Starting...",
+        "category": "Warm Up"
+      },
+      "date": "2026-05-01T10:47:13.501285+00:00"
+    },
+    {
+      "user": {
+        "id": 10,
+        "name": "Afrin Zaman"
+      },
+      "type": "correct",
+      "challenge_id": 3,
+      "team": null,
+      "id": 57,
+      "challenge": {
+        "id": 3,
+        "value": 60,
+        "name": "Library Echo",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T10:29:35.345039+00:00"
+    }
+  ],
+  "meta": {
+    "count": 5
+  }
+}

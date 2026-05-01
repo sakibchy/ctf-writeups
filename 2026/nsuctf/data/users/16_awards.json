@@ -1,0 +1,73 @@
+{
+  "success": true,
+  "data": [
+    {
+      "date": "2026-05-01T15:01:09.524615+00:00",
+      "id": 62,
+      "icon": null,
+      "category": "hints",
+      "user": 16,
+      "value": -5,
+      "name": "Hint 16",
+      "team_id": null,
+      "team": null,
+      "user_id": 16,
+      "description": "Hint for Legacy Whispers"
+    },
+    {
+      "date": "2026-05-01T14:26:54.231726+00:00",
+      "id": 49,
+      "icon": null,
+      "category": "hints",
+      "user": 16,
+      "value": -15,
+      "name": "Hint 14",
+      "team_id": null,
+      "team": null,
+      "user_id": 16,
+      "description": "Hint for Secret Rasta"
+    },
+    {
+      "date": "2026-05-01T14:01:45.539085+00:00",
+      "id": 39,
+      "icon": null,
+      "category": "hints",
+      "user": 16,
+      "value": 0,
+      "name": "Hint 15",
+      "team_id": null,
+      "team": null,
+      "user_id": 16,
+      "description": "Hint for Mischief Managed"
+    },
+    {
+      "date": "2026-05-01T12:29:46.452338+00:00",
+      "id": 11,
+      "icon": null,
+      "category": "hints",
+      "user": 16,
+      "value": 0,
+      "name": "Hint 5",
+      "team_id": null,
+      "team": null,
+      "user_id": 16,
+      "description": "Hint for Mischief Managed"
+    },
+    {
+      "date": "2026-05-01T12:23:08.928790+00:00",
+      "id": 3,
+      "icon": null,
+      "category": "hints",
+      "user": 16,
+      "value": 0,
+      "name": "Hint 4",
+      "team_id": null,
+      "team": null,
+      "user_id": 16,
+      "description": "Hint for Mischief Managed"
+    }
+  ],
+  "meta": {
+    "count": 5
+  }
+}

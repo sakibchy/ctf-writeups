@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "data": {
+    "bracket_id": null,
+    "affiliation": "NSU",
+    "oauth_id": null,
+    "fields": [
+      {
+        "field_id": 1,
+        "value": "01989957808",
+        "name": "Mobile Number",
+        "type": "text",
+        "description": ""
+      }
+    ],
+    "name": "Speaker",
+    "team_id": null,
+    "website": null,
+    "id": 12,
+    "country": "BD",
+    "place": "14th",
+    "score": 1350
+  }
+}

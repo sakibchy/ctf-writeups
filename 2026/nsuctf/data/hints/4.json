@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "data": {
+    "title": "hint 1",
+    "cost": 0,
+    "challenge_id": 5,
+    "content": "Fred and George never cast a spell just once.  \nThey repeat the same trick until someone notices the pattern.",
+    "challenge": 5,
+    "html": "<p>Fred and George never cast a spell just once.<br />\nThey repeat the same trick until someone notices the pattern.</p>\n",
+    "id": 4,
+    "type": "standard"
+  }
+}

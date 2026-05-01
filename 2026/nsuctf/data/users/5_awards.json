@@ -1,0 +1,60 @@
+{
+  "success": true,
+  "data": [
+    {
+      "date": "2026-05-01T13:47:06.619286+00:00",
+      "id": 33,
+      "icon": null,
+      "category": "hints",
+      "user": 5,
+      "value": 0,
+      "name": "Hint 6",
+      "team_id": null,
+      "team": null,
+      "user_id": 5,
+      "description": "Hint for Apa offline"
+    },
+    {
+      "date": "2026-05-01T12:39:30.897628+00:00",
+      "id": 15,
+      "icon": null,
+      "category": "hints",
+      "user": 5,
+      "value": 0,
+      "name": "Hint 5",
+      "team_id": null,
+      "team": null,
+      "user_id": 5,
+      "description": "Hint for Mischief Managed"
+    },
+    {
+      "date": "2026-05-01T12:39:09.635207+00:00",
+      "id": 14,
+      "icon": null,
+      "category": "hints",
+      "user": 5,
+      "value": 0,
+      "name": "Hint 4",
+      "team_id": null,
+      "team": null,
+      "user_id": 5,
+      "description": "Hint for Mischief Managed"
+    },
+    {
+      "date": "2026-05-01T12:14:56.177958+00:00",
+      "id": 2,
+      "icon": null,
+      "category": "hints",
+      "user": 5,
+      "value": -5,
+      "name": "Hint 2",
+      "team_id": null,
+      "team": null,
+      "user_id": 5,
+      "description": "Hint for Apa\u2019r Bideshi Barta"
+    }
+  ],
+  "meta": {
+    "count": 4
+  }
+}

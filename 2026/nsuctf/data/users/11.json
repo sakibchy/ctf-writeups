@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "data": {
+    "bracket_id": null,
+    "affiliation": "NSU",
+    "oauth_id": null,
+    "fields": [
+      {
+        "field_id": 1,
+        "value": "01633014952",
+        "name": "Mobile Number",
+        "type": "text",
+        "description": ""
+      }
+    ],
+    "name": "Toha764",
+    "team_id": null,
+    "website": null,
+    "id": 11,
+    "country": "BD",
+    "place": "6th",
+    "score": 1935
+  }
+}

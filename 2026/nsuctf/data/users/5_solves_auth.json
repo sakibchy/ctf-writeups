@@ -1,0 +1,331 @@
+{
+  "success": true,
+  "data": [
+    {
+      "user": {
+        "id": 5,
+        "name": "Sakibx"
+      },
+      "type": "correct",
+      "challenge_id": 21,
+      "team": null,
+      "id": 842,
+      "challenge": {
+        "id": 21,
+        "value": 250,
+        "name": "Apa Return Permit",
+        "category": "Reverse Engineering"
+      },
+      "date": "2026-05-01T15:14:53.534178+00:00"
+    },
+    {
+      "user": {
+        "id": 5,
+        "name": "Sakibx"
+      },
+      "type": "correct",
+      "challenge_id": 20,
+      "team": null,
+      "id": 827,
+      "challenge": {
+        "id": 20,
+        "value": 350,
+        "name": "Apa offline",
+        "category": "Reverse Engineering"
+      },
+      "date": "2026-05-01T15:05:09.772966+00:00"
+    },
+    {
+      "user": {
+        "id": 5,
+        "name": "Sakibx"
+      },
+      "type": "correct",
+      "challenge_id": 17,
+      "team": null,
+      "id": 819,
+      "challenge": {
+        "id": 17,
+        "value": 120,
+        "name": "Sharkkkkkkk",
+        "category": "Networking"
+      },
+      "date": "2026-05-01T14:55:42.879121+00:00"
+    },
+    {
+      "user": {
+        "id": 5,
+        "name": "Sakibx"
+      },
+      "type": "correct",
+      "challenge_id": 22,
+      "team": null,
+      "id": 815,
+      "challenge": {
+        "id": 22,
+        "value": 350,
+        "name": "Secret Rasta",
+        "category": "Web hacking"
+      },
+      "date": "2026-05-01T14:50:12.902206+00:00"
+    },
+    {
+      "user": {
+        "id": 5,
+        "name": "Sakibx"
+      },
+      "type": "correct",
+      "challenge_id": 16,
+      "team": null,
+      "id": 814,
+      "challenge": {
+        "id": 16,
+        "value": 100,
+        "name": "Sharkkkk",
+        "category": "Networking"
+      },
+      "date": "2026-05-01T14:49:19.816409+00:00"
+    },
+    {
+      "user": {
+        "id": 5,
+        "name": "Sakibx"
+      },
+      "type": "correct",
+      "challenge_id": 8,
+      "team": null,
+      "id": 639,
+      "challenge": {
+        "id": 8,
+        "value": 400,
+        "name": "The Half-Blood Relation",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T13:32:58.652382+00:00"
+    },
+    {
+      "user": {
+        "id": 5,
+        "name": "Sakibx"
+      },
+      "type": "correct",
+      "challenge_id": 23,
+      "team": null,
+      "id": 600,
+      "challenge": {
+        "id": 23,
+        "value": 100,
+        "name": "Where?",
+        "category": "OSINT"
+      },
+      "date": "2026-05-01T13:19:50.766416+00:00"
+    },
+    {
+      "user": {
+        "id": 5,
+        "name": "Sakibx"
+      },
+      "type": "correct",
+      "challenge_id": 15,
+      "team": null,
+      "id": 481,
+      "challenge": {
+        "id": 15,
+        "value": 170,
+        "name": "Again Archive!",
+        "category": "Web hacking"
+      },
+      "date": "2026-05-01T12:26:53.849653+00:00"
+    },
+    {
+      "user": {
+        "id": 5,
+        "name": "Sakibx"
+      },
+      "type": "correct",
+      "challenge_id": 6,
+      "team": null,
+      "id": 467,
+      "challenge": {
+        "id": 6,
+        "value": 200,
+        "name": "The Twin Wands",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T12:23:50.674196+00:00"
+    },
+    {
+      "user": {
+        "id": 5,
+        "name": "Sakibx"
+      },
+      "type": "correct",
+      "challenge_id": 11,
+      "team": null,
+      "id": 392,
+      "challenge": {
+        "id": 11,
+        "value": 120,
+        "name": "Admin",
+        "category": "Web hacking"
+      },
+      "date": "2026-05-01T12:01:40.075542+00:00"
+    },
+    {
+      "user": {
+        "id": 5,
+        "name": "Sakibx"
+      },
+      "type": "correct",
+      "challenge_id": 18,
+      "team": null,
+      "id": 386,
+      "challenge": {
+        "id": 18,
+        "value": 100,
+        "name": "Apa\u2019s Last Slogan",
+        "category": "Reverse Engineering"
+      },
+      "date": "2026-05-01T11:50:24.011109+00:00"
+    },
+    {
+      "user": {
+        "id": 5,
+        "name": "Sakibx"
+      },
+      "type": "correct",
+      "challenge_id": 14,
+      "team": null,
+      "id": 355,
+      "challenge": {
+        "id": 14,
+        "value": 70,
+        "name": "First Spell",
+        "category": "Reverse Engineering"
+      },
+      "date": "2026-05-01T11:44:25.106422+00:00"
+    },
+    {
+      "user": {
+        "id": 5,
+        "name": "Sakibx"
+      },
+      "type": "correct",
+      "challenge_id": 13,
+      "team": null,
+      "id": 276,
+      "challenge": {
+        "id": 13,
+        "value": 50,
+        "name": "Sharkk",
+        "category": "Networking"
+      },
+      "date": "2026-05-01T11:14:15.047754+00:00"
+    },
+    {
+      "user": {
+        "id": 5,
+        "name": "Sakibx"
+      },
+      "type": "correct",
+      "challenge_id": 10,
+      "team": null,
+      "id": 250,
+      "challenge": {
+        "id": 10,
+        "value": 200,
+        "name": "Echoes of the Leaf",
+        "category": "OSINT"
+      },
+      "date": "2026-05-01T11:07:22.263302+00:00"
+    },
+    {
+      "user": {
+        "id": 5,
+        "name": "Sakibx"
+      },
+      "type": "correct",
+      "challenge_id": 9,
+      "team": null,
+      "id": 217,
+      "challenge": {
+        "id": 9,
+        "value": 150,
+        "name": "Courage",
+        "category": "OSINT"
+      },
+      "date": "2026-05-01T10:56:51.206767+00:00"
+    },
+    {
+      "user": {
+        "id": 5,
+        "name": "Sakibx"
+      },
+      "type": "correct",
+      "challenge_id": 2,
+      "team": null,
+      "id": 93,
+      "challenge": {
+        "id": 2,
+        "value": 80,
+        "name": "The Ravenclaw Keyword",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T10:33:49.374425+00:00"
+    },
+    {
+      "user": {
+        "id": 5,
+        "name": "Sakibx"
+      },
+      "type": "correct",
+      "challenge_id": 4,
+      "team": null,
+      "id": 68,
+      "challenge": {
+        "id": 4,
+        "value": 70,
+        "name": "Owl Post Delay",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T10:30:42.250256+00:00"
+    },
+    {
+      "user": {
+        "id": 5,
+        "name": "Sakibx"
+      },
+      "type": "correct",
+      "challenge_id": 3,
+      "team": null,
+      "id": 18,
+      "challenge": {
+        "id": 3,
+        "value": 60,
+        "name": "Library Echo",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T10:22:55.212576+00:00"
+    },
+    {
+      "user": {
+        "id": 5,
+        "name": "Sakibx"
+      },
+      "type": "correct",
+      "challenge_id": 1,
+      "team": null,
+      "id": 9,
+      "challenge": {
+        "id": 1,
+        "value": 20,
+        "name": "Starting...",
+        "category": "Warm Up"
+      },
+      "date": "2026-05-01T10:19:56.476441+00:00"
+    }
+  ],
+  "meta": {
+    "count": 19
+  }
+}

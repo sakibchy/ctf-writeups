@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "data": {
+    "bracket_id": null,
+    "affiliation": null,
+    "oauth_id": null,
+    "fields": [
+      {
+        "field_id": 1,
+        "value": "01521540827",
+        "name": "Mobile Number",
+        "type": "text",
+        "description": ""
+      }
+    ],
+    "name": "araf",
+    "team_id": null,
+    "website": null,
+    "id": 20,
+    "country": null,
+    "place": "18th",
+    "score": 230
+  }
+}

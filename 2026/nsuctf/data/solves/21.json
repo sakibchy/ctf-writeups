@@ -1,0 +1,17 @@
+{
+  "success": true,
+  "data": [
+    {
+      "account_id": 5,
+      "name": "Sakibx",
+      "date": "2026-05-01T15:14:53.534178Z",
+      "account_url": "/users/5"
+    },
+    {
+      "account_id": 7,
+      "name": "Rishat",
+      "date": "2026-05-01T15:29:51.273896Z",
+      "account_url": "/users/7"
+    }
+  ]
+}

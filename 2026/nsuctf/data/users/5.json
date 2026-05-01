@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "data": {
+    "bracket_id": null,
+    "affiliation": "NSU",
+    "oauth_id": null,
+    "fields": [
+      {
+        "field_id": 1,
+        "value": "01841516273",
+        "name": "Mobile Number",
+        "type": "text",
+        "description": ""
+      }
+    ],
+    "name": "Sakibx",
+    "team_id": null,
+    "website": "https://news.rr.nihalnavath.com/posts/PRIME-47ede898",
+    "id": 5,
+    "country": "BD",
+    "place": "1st",
+    "score": 2955
+  }
+}

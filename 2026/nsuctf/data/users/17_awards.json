@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "data": [
+    {
+      "date": "2026-05-01T13:06:29.410274+00:00",
+      "id": 26,
+      "icon": null,
+      "category": "hints",
+      "user": 17,
+      "value": -15,
+      "name": "Hint 1",
+      "team_id": null,
+      "team": null,
+      "user_id": 17,
+      "description": "Hint for The Half-Blood Relation"
+    }
+  ],
+  "meta": {
+    "count": 1
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "success": true,
+  "data": [
+    {
+      "date": "2026-05-01T18:26:37.171503+00:00",
+      "id": 66,
+      "icon": null,
+      "category": "hints",
+      "user": 18,
+      "value": -10,
+      "name": "Hint 12",
+      "team_id": null,
+      "team": null,
+      "user_id": 18,
+      "description": "Hint for Apa Return Permit"
+    },
+    {
+      "date": "2026-05-01T14:37:32.253008+00:00",
+      "id": 55,
+      "icon": null,
+      "category": "hints",
+      "user": 18,
+      "value": -5,
+      "name": "Hint 11",
+      "team_id": null,
+      "team": null,
+      "user_id": 18,
+      "description": "Hint for Apa Return Permit"
+    },
+    {
+      "date": "2026-05-01T14:22:18.541890+00:00",
+      "id": 48,
+      "icon": null,
+      "category": "hints",
+      "user": 18,
+      "value": 0,
+      "name": "Hint 10",
+      "team_id": null,
+      "team": null,
+      "user_id": 18,
+      "description": "Hint for Apa Return Permit"
+    },
+    {
+      "date": "2026-05-01T14:02:34.430842+00:00",
+      "id": 42,
+      "icon": null,
+      "category": "hints",
+      "user": 18,
+      "value": 0,
+      "name": "Hint 15",
+      "team_id": null,
+      "team": null,
+      "user_id": 18,
+      "description": "Hint for Mischief Managed"
+    },
+    {
+      "date": "2026-05-01T14:00:17.178902+00:00",
+      "id": 38,
+      "icon": null,
+      "category": "hints",
+      "user": 18,
+      "value": -5,
+      "name": "Hint 2",
+      "team_id": null,
+      "team": null,
+      "user_id": 18,
+      "description": "Hint for Apa\u2019r Bideshi Barta"
+    },
+    {
+      "date": "2026-05-01T13:58:14.584925+00:00",
+      "id": 37,
+      "icon": null,
+      "category": "hints",
+      "user": 18,
+      "value": 0,
+      "name": "Hint 6",
+      "team_id": null,
+      "team": null,
+      "user_id": 18,
+      "description": "Hint for Apa offline"
+    },
+    {
+      "date": "2026-05-01T12:55:41.157869+00:00",
+      "id": 21,
+      "icon": null,
+      "category": "hints",
+      "user": 18,
+      "value": 0,
+      "name": "Hint 5",
+      "team_id": null,
+      "team": null,
+      "user_id": 18,
+      "description": "Hint for Mischief Managed"
+    },
+    {
+      "date": "2026-05-01T12:55:27.237192+00:00",
+      "id": 20,
+      "icon": null,
+      "category": "hints",
+      "user": 18,
+      "value": 0,
+      "name": "Hint 4",
+      "team_id": null,
+      "team": null,
+      "user_id": 18,
+      "description": "Hint for Mischief Managed"
+    }
+  ],
+  "meta": {
+    "count": 8
+  }
+}

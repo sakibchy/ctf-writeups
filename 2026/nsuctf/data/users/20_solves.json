@@ -1,0 +1,76 @@
+{
+  "success": true,
+  "data": [
+    {
+      "user": {
+        "id": 20,
+        "name": "araf"
+      },
+      "type": "correct",
+      "challenge_id": 2,
+      "team": null,
+      "id": 297,
+      "challenge": {
+        "id": 2,
+        "value": 80,
+        "name": "The Ravenclaw Keyword",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T11:24:07.080708+00:00"
+    },
+    {
+      "user": {
+        "id": 20,
+        "name": "araf"
+      },
+      "type": "correct",
+      "challenge_id": 4,
+      "team": null,
+      "id": 281,
+      "challenge": {
+        "id": 4,
+        "value": 70,
+        "name": "Owl Post Delay",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T11:15:01.419620+00:00"
+    },
+    {
+      "user": {
+        "id": 20,
+        "name": "araf"
+      },
+      "type": "correct",
+      "challenge_id": 3,
+      "team": null,
+      "id": 253,
+      "challenge": {
+        "id": 3,
+        "value": 60,
+        "name": "Library Echo",
+        "category": "Cryptography"
+      },
+      "date": "2026-05-01T11:09:13.446505+00:00"
+    },
+    {
+      "user": {
+        "id": 20,
+        "name": "araf"
+      },
+      "type": "correct",
+      "challenge_id": 1,
+      "team": null,
+      "id": 166,
+      "challenge": {
+        "id": 1,
+        "value": 20,
+        "name": "Starting...",
+        "category": "Warm Up"
+      },
+      "date": "2026-05-01T10:47:32.131084+00:00"
+    }
+  ],
+  "meta": {
+    "count": 4
+  }
+}

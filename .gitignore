@@ -1,0 +1,17 @@
+# Raw site mirror — too large and not useful in git
+archive/site_content/
+
+# Keep the data JSON but skip the raw archive scripts
+archive/archive.py
+archive/archive_auth.py
+
+# Large binary files — track with Git LFS once installed:
+#   git lfs install
+#   git lfs track "*.pcapng" "*.mp4"
+#   then remove these lines and re-add the files
+**/sharkk/traffic.pcapng
+**/view-from-the-room/view.mp4
+
+# OS
+.DS_Store
+Thumbs.db

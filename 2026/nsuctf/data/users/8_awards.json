@@ -1,0 +1,99 @@
+{
+  "success": true,
+  "data": [
+    {
+      "date": "2026-05-01T15:02:17.872364+00:00",
+      "id": 63,
+      "icon": null,
+      "category": "hints",
+      "user": 8,
+      "value": -5,
+      "name": "Hint 16",
+      "team_id": null,
+      "team": null,
+      "user_id": 8,
+      "description": "Hint for Legacy Whispers"
+    },
+    {
+      "date": "2026-05-01T14:45:50.310010+00:00",
+      "id": 58,
+      "icon": null,
+      "category": "hints",
+      "user": 8,
+      "value": -20,
+      "name": "Hint 3",
+      "team_id": null,
+      "team": null,
+      "user_id": 8,
+      "description": "Hint for Apa\u2019r Bideshi Barta"
+    },
+    {
+      "date": "2026-05-01T14:44:25.202508+00:00",
+      "id": 57,
+      "icon": null,
+      "category": "hints",
+      "user": 8,
+      "value": -5,
+      "name": "Hint 2",
+      "team_id": null,
+      "team": null,
+      "user_id": 8,
+      "description": "Hint for Apa\u2019r Bideshi Barta"
+    },
+    {
+      "date": "2026-05-01T14:02:41.539247+00:00",
+      "id": 43,
+      "icon": null,
+      "category": "hints",
+      "user": 8,
+      "value": 0,
+      "name": "Hint 15",
+      "team_id": null,
+      "team": null,
+      "user_id": 8,
+      "description": "Hint for Mischief Managed"
+    },
+    {
+      "date": "2026-05-01T13:39:41.424453+00:00",
+      "id": 31,
+      "icon": null,
+      "category": "hints",
+      "user": 8,
+      "value": 0,
+      "name": "Hint 6",
+      "team_id": null,
+      "team": null,
+      "user_id": 8,
+      "description": "Hint for Apa offline"
+    },
+    {
+      "date": "2026-05-01T13:02:42.001932+00:00",
+      "id": 24,
+      "icon": null,
+      "category": "hints",
+      "user": 8,
+      "value": 0,
+      "name": "Hint 5",
+      "team_id": null,
+      "team": null,
+      "user_id": 8,
+      "description": "Hint for Mischief Managed"
+    },
+    {
+      "date": "2026-05-01T13:01:55.173610+00:00",
+      "id": 23,
+      "icon": null,
+      "category": "hints",
+      "user": 8,
+      "value": 0,
+      "name": "Hint 4",
+      "team_id": null,
+      "team": null,
+      "user_id": 8,
+      "description": "Hint for Mischief Managed"
+    }
+  ],
+  "meta": {
+    "count": 7
+  }
+}

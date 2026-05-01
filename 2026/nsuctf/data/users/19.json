@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "data": {
+    "bracket_id": null,
+    "affiliation": "NSU",
+    "oauth_id": null,
+    "fields": [
+      {
+        "field_id": 1,
+        "value": "01931104262",
+        "name": "Mobile Number",
+        "type": "text",
+        "description": ""
+      }
+    ],
+    "name": "farhan",
+    "team_id": null,
+    "website": null,
+    "id": 19,
+    "country": "BD",
+    "place": "12th",
+    "score": 1405
+  }
+}

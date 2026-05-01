@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "data": {
+    "bracket_id": null,
+    "affiliation": "NSU",
+    "oauth_id": null,
+    "fields": [
+      {
+        "field_id": 1,
+        "value": "01862498828",
+        "name": "Mobile Number",
+        "type": "text",
+        "description": ""
+      }
+    ],
+    "name": "Copperfield",
+    "team_id": null,
+    "website": null,
+    "id": 4,
+    "country": "BD",
+    "place": "3rd",
+    "score": 2285
+  }
+}
