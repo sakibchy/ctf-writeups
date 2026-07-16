@@ -19,3 +19,7 @@ Thumbs.db
 # AI configurations
 .claude/
 claude/
+
+# Massive memory dumps/forensics exceeding LFS limits
+2026/cybernauts-ctf/challenges/Forensic/DESKTOP-VANCE-CFO.zip
+2026/cybernauts-ctf/challenges/Forensic/EGOTRIP.zip
