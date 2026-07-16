@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xi="http://www.w3.org/2001/XInclude" width="900" height="300">
+<rect width="900" height="300" fill="white"/>
+<text x="10" y="80" font-size="28" fill="black"><xi:include href="/flag" parse="text"/></text>
+<text x="10" y="160" font-size="28" fill="black"><xi:include href="/flag.txt" parse="text"/></text>
+</svg>

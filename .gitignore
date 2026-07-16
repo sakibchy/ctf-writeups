@@ -15,3 +15,7 @@ archive/archive_auth.py
 # OS
 .DS_Store
 Thumbs.db
+
+# AI configurations
+.claude/
+claude/

@@ -1,0 +1,1 @@
+{"error":"magick: unable to open image '/tmp/riffhack-uploads/b01a004dae7a49289e562c1fafd6cc32.txt': No such file or directory @ error/blob.c/OpenBlob/3700.\nmagick: unable to open file '/tmp/riffhack-uploads/b01a004dae7a49289e562c1fafd6cc32.txt': No such file or directory @ error/msl.c/ProcessMSLScript/7426."}

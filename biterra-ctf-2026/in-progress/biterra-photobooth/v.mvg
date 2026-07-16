@@ -1,0 +1,4 @@
+push graphic-context
+viewbox 0 0 80 80
+text 5,20 'hi'
+pop graphic-context

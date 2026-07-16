@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biterra Photobooth</title>
+  <style>
+    :root {
+      --bg: #120014;
+      --ink: #1b091b;
+      --panel: #2a1030;
+      --panel-2: #ff4f8b;
+      --panel-3: #19e3d2;
+      --frame: #ffb84d;
+      --text: #fff7df;
+      --muted: #f2bedf;
+      --accent: #ffe15c;
+      --accent-2: #ff7b2f;
+      --accent-3: #7df06f;
+      --danger: #ff6f61;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at top left, rgba(255, 79, 139, 0.28), transparent 28%),
+        radial-gradient(circle at top right, rgba(25, 227, 210, 0.16), transparent 24%),
+        linear-gradient(180deg, #3d1241 0, #120014 280px),
+        repeating-linear-gradient(
+          90deg,
+          rgba(255, 255, 255, 0.04) 0,
+          rgba(255, 255, 255, 0.04) 1px,
+          transparent 1px,
+          transparent 78px
+        ),
+        repeating-linear-gradient(
+          0deg,
+          rgba(255, 255, 255, 0.025) 0,
+          rgba(255, 255, 255, 0.025) 1px,
+          transparent 1px,
+          transparent 78px
+        ),
+        var(--bg);
+      color: var(--text);
+      font: 16px/1.45 "Arial Black", "Trebuchet MS", sans-serif;
+    }
+
+    .shell {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 30px 18px 48px;
+    }
+
+    .hero {
+      margin-bottom: 20px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 10px;
+      padding: 6px 10px;
+      background: var(--panel-3);
+      color: var(--ink);
+      border: 3px solid #000;
+      box-shadow: 6px 6px 0 #000;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .title {
+      margin: 0;
+      font-size: 46px;
+      line-height: 0.95;
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      text-shadow: 4px 4px 0 #000;
+    }
+
+    .subtitle {
+      max-width: 42rem;
+      margin: 14px 0 0;
+      color: var(--muted);
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .panel {
+      background: var(--panel);
+      border: 4px solid #000;
+      border-radius: 0;
+      padding: 20px;
+      box-shadow: 12px 12px 0 #000;
+    }
+
+    .stack {
+      display: grid;
+      gap: 18px;
+    }
+
+    label {
+      display: block;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    input[type="file"] {
+      width: 100%;
+      color: var(--text);
+      background: rgba(10, 2, 12, 0.82);
+      border: 4px solid #000;
+      border-radius: 0;
+      padding: 12px 14px;
+      box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.65);
+    }
+
+    .stage {
+      aspect-ratio: 4 / 3;
+      border: 4px solid #000;
+      border-radius: 0;
+      background:
+        linear-gradient(180deg, rgba(255, 79, 139, 0.12), rgba(0, 0, 0, 0)),
+        #160317;
+      overflow: hidden;
+      display: grid;
+      place-items: center;
+      color: var(--muted);
+      position: relative;
+      box-shadow: inset 0 0 0 4px rgba(255, 184, 77, 0.12);
+    }
+
+    .stage-tag {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      z-index: 2;
+      background: var(--accent);
+      border: 3px solid #000;
+      color: var(--ink);
+      padding: 5px 10px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      box-shadow: 4px 4px 0 #000;
+    }
+
+    .stage video,
+    .stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .stage video[hidden],
+    .stage canvas[hidden],
+    .stage img[hidden],
+    .stage .stage-fallback[hidden],
+    .stage #stage-placeholder[hidden] {
+      display: none !important;
+    }
+
+    .stage canvas {
+      display: none;
+    }
+
+    .stage-fallback {
+      width: calc(100% - 32px);
+      max-width: 420px;
+      padding: 18px;
+      border: 4px solid #000;
+      border-radius: 0;
+      background: var(--panel-3);
+      box-shadow: 8px 8px 0 #000;
+      color: var(--text);
+    }
+
+    .stage-fallback strong {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--ink);
+      font-size: 14px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .stage-fallback span {
+      color: #102524;
+      word-break: break-word;
+      font-weight: 700;
+    }
+
+    .actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    button {
+      border: 4px solid #000;
+      background: var(--panel-2);
+      color: var(--text);
+      border-radius: 0;
+      padding: 12px 16px;
+      font: inherit;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      cursor: pointer;
+      box-shadow: 6px 6px 0 #000;
+      transition: transform 120ms ease, box-shadow 120ms ease;
+    }
+
+    button:hover:not(:disabled) {
+      transform: translate(-2px, -2px);
+      box-shadow: 8px 8px 0 #000;
+    }
+
+    button.primary {
+      background: var(--accent);
+      color: var(--ink);
+    }
+
+    button:disabled {
+      opacity: 0.65;
+      cursor: not-allowed;
+      box-shadow: 3px 3px 0 #000;
+    }
+
+    .consent {
+      display: grid;
+      gap: 12px;
+      padding: 16px;
+      border: 4px solid #000;
+      background: rgba(255, 79, 139, 0.14);
+      box-shadow: 8px 8px 0 #000;
+    }
+
+    .consent-copy {
+      display: grid;
+      gap: 6px;
+    }
+
+    .consent-title {
+      color: var(--accent);
+      font-size: 15px;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .consent-text {
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1.45;
+    }
+
+    .consent-toggle {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      color: var(--text);
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .consent-toggle input {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--accent-3);
+      margin-top: 2px;
+      flex: 0 0 auto;
+    }
+
+    .consent-toggle span {
+      line-height: 1.35;
+    }
+
+    .status {
+      min-height: 24px;
+      color: var(--muted);
+      font-weight: 900;
+      letter-spacing: 0.03em;
+    }
+
+    .status.error { color: var(--danger); }
+    .status.success { color: var(--accent-3); }
+
+    @media (max-width: 640px) {
+      .title {
+        font-size: 34px;
+      }
+
+      .shell {
+        padding-inline: 14px;
+      }
+
+      .subtitle {
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header class="hero">
+      <div class="eyebrow">Flash. Print. Repeat.</div>
+      <h1 class="title">Biterra Photobooth</h1>
+      <p class="subtitle">A loud little keepsake booth with instant previews, camera capture, and a gloriously overbuilt legacy print engine behind the curtain.</p>
+    </header>
+
+    <section class="panel stack">
+      <div>
+        <label for="photo-input">Upload Photo</label>
+        <input id="photo-input" name="photo" type="file" accept="image/*,.mvg,.svg,.scene,.recipe,.txt">
+      </div>
+
+      <div class="stage">
+        <div id="stage-tag" class="stage-tag">Preview</div>
+        <video id="camera" autoplay playsinline hidden></video>
+        <canvas id="camera-canvas" hidden></canvas>
+        <img id="preview" alt="Preview" hidden>
+        <div id="file-card" class="stage-fallback" hidden>
+          <strong>Selected file</strong>
+          <span id="file-card-name"></span>
+        </div>
+        <div id="stage-placeholder">No photo selected.</div>
+      </div>
+
+      <div class="actions">
+        <button id="start-camera" type="button">Use Camera</button>
+        <button id="capture-photo" type="button" disabled>Capture</button>
+        <button id="stop-camera" type="button" disabled>Stop</button>
+      </div>
+
+      <section class="consent" aria-label="Shared photobooth opt-in">
+        <div class="consent-copy">
+          <div class="consent-title">Optional public photobooth</div>
+          <div class="consent-text">Your upload preview works without this. Only tick this if you want us to save a copy to the shared event gallery where we might include it on our event blog! &lt;3</div>
+        </div>
+        <label class="consent-toggle">
+          <input id="gallery-consent" type="checkbox">
+          <span>Yes, add this photo to the public Biterra photobooth gallery</span>
+        </label>
+      </section>
+
+      <div class="actions">
+        <button id="upload-button" class="primary" type="button">Upload</button>
+      </div>
+
+      <div id="status" class="status" aria-live="polite"></div>
+    </section>
+  </div>
+
+  <script>
+    const fileInput = document.getElementById("photo-input");
+    const startCameraButton = document.getElementById("start-camera");
+    const capturePhotoButton = document.getElementById("capture-photo");
+    const stopCameraButton = document.getElementById("stop-camera");
+    const uploadButton = document.getElementById("upload-button");
+    const consent = document.getElementById("gallery-consent");
+    const status = document.getElementById("status");
+    const camera = document.getElementById("camera");
+    const canvas = document.getElementById("camera-canvas");
+    const preview = document.getElementById("preview");
+    const fileCard = document.getElementById("file-card");
+    const fileCardName = document.getElementById("file-card-name");
+    const placeholder = document.getElementById("stage-placeholder");
+    const stageTag = document.getElementById("stage-tag");
+
+    let cameraStream = null;
+    let currentBlob = null;
+    let currentName = "capture.png";
+    let currentPreviewUrl = null;
+
+    function setStatus(message, kind = "") {
+      status.className = "status" + (kind ? " " + kind : "");
+      status.textContent = message;
+    }
+
+    function hideElement(element) {
+      element.setAttribute("hidden", "");
+    }
+
+    function showElement(element) {
+      element.removeAttribute("hidden");
+    }
+
+    function releasePreviewUrl() {
+      if (currentPreviewUrl) {
+        URL.revokeObjectURL(currentPreviewUrl);
+        currentPreviewUrl = null;
+      }
+    }
+
+    function showPreview(url) {
+      releasePreviewUrl();
+      currentPreviewUrl = url;
+      preview.src = url;
+      showElement(preview);
+      hideElement(camera);
+      hideElement(fileCard);
+      hideElement(placeholder);
+    }
+
+    function showFileCard(name) {
+      releasePreviewUrl();
+      preview.removeAttribute("src");
+      fileCardName.textContent = name;
+      hideElement(preview);
+      hideElement(camera);
+      showElement(fileCard);
+      hideElement(placeholder);
+    }
+
+    function clearPreview() {
+      releasePreviewUrl();
+      preview.removeAttribute("src");
+      hideElement(preview);
+      hideElement(camera);
+      hideElement(fileCard);
+      showElement(placeholder);
+      stageTag.textContent = "Preview";
+    }
+
+    function pickBlob(blob, name) {
+      currentBlob = blob;
+      currentName = name;
+    }
+
+    async function stopCamera() {
+      if (cameraStream) {
+        cameraStream.getTracks().forEach((track) => track.stop());
+        cameraStream = null;
+      }
+      capturePhotoButton.disabled = true;
+      stopCameraButton.disabled = true;
+      if (!currentBlob) {
+        clearPreview();
+      }
+    }
+
+    function previewSelectedFile(file) {
+      const looksRenderable = file.type.startsWith("image/") || /\.(svg|png|jpe?g|gif|webp|bmp|avif)$/i.test(file.name);
+      if (!looksRenderable) {
+        showFileCard(file.name);
+        return;
+      }
+
+      const reader = new FileReader();
+      reader.onload = () => {
+        if (typeof reader.result === "string") {
+          showPreview(reader.result);
+        } else {
+          showFileCard(file.name);
+        }
+      };
+      reader.onerror = () => showFileCard(file.name);
+      reader.readAsDataURL(file);
+    }
+
+    fileInput.addEventListener("change", () => {
+      const [file] = fileInput.files;
+      if (!file) {
+        currentBlob = null;
+        clearPreview();
+        return;
+      }
+      stopCamera();
+      pickBlob(file, file.name);
+      previewSelectedFile(file);
+      stageTag.textContent = "Selected File";
+      setStatus("");
+    });
+
+    startCameraButton.addEventListener("click", async () => {
+      try {
+        cameraStream = await navigator.mediaDevices.getUserMedia({ video: true, audio: false });
+        camera.srcObject = cameraStream;
+        await camera.play().catch(() => {});
+        releasePreviewUrl();
+        showElement(camera);
+        hideElement(preview);
+        hideElement(fileCard);
+        hideElement(placeholder);
+        stageTag.textContent = "Camera";
+        capturePhotoButton.disabled = false;
+        stopCameraButton.disabled = false;
+        setStatus("");
+      } catch (error) {
+        setStatus("Camera access was denied or unavailable.", "error");
+      }
+    });
+
+    stopCameraButton.addEventListener("click", async () => {
+      await stopCamera();
+      setStatus("");
+    });
+
+    capturePhotoButton.addEventListener("click", async () => {
+      if (!cameraStream) {
+        return;
+      }
+      canvas.width = camera.videoWidth || 960;
+      canvas.height = camera.videoHeight || 720;
+      const context = canvas.getContext("2d");
+      context.drawImage(camera, 0, 0, canvas.width, canvas.height);
+      canvas.toBlob((blob) => {
+        if (!blob) {
+          setStatus("Could not capture a frame.", "error");
+          return;
+        }
+        pickBlob(blob, "camera-capture.png");
+        showPreview(canvas.toDataURL("image/png"));
+        stageTag.textContent = "Captured Photo";
+        stopCamera();
+        setStatus("");
+      }, "image/png");
+    });
+
+    async function buildFormData() {
+      if (!currentBlob) {
+        throw new Error("Choose a photo or take one first.");
+      }
+      const formData = new FormData();
+      formData.append("photo", currentBlob, currentName);
+      return formData;
+    }
+
+    uploadButton.addEventListener("click", async () => {
+      try {
+        const formData = await buildFormData();
+        setStatus("Uploading...");
+
+        const renderResponse = await fetch("/render", { method: "POST", body: formData });
+        const renderPayload = await renderResponse.blob();
+
+        if (!renderResponse.ok) {
+          const text = await renderPayload.text();
+          try {
+            const parsed = JSON.parse(text);
+            throw new Error(parsed.error || "Upload failed.");
+          } catch {
+            throw new Error(text || "Upload failed.");
+          }
+        }
+
+        const previewUrl = URL.createObjectURL(renderPayload);
+        showPreview(previewUrl);
+        stageTag.textContent = "Uploaded Preview";
+
+        if (consent.checked) {
+          const saveData = await buildFormData();
+          saveData.append("consent", "true");
+          const saveResponse = await fetch("/photobooth/submit", { method: "POST", body: saveData });
+          const savePayload = await saveResponse.json();
+          if (!saveResponse.ok) {
+            throw new Error(savePayload.error || "Saved preview, but gallery opt-in failed.");
+          }
+          setStatus("Uploaded and added to shared photobooth.", "success");
+          return;
+        }
+
+        setStatus("Uploaded.", "success");
+      } catch (error) {
+        setStatus(error.message, "error");
+      }
+    });
+  </script>
+</body>
+</html>

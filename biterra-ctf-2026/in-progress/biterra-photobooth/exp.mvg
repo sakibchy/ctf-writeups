@@ -1,0 +1,5 @@
+push graphic-context
+viewbox 0 0 700 600
+fill black
+text 10,40 '@/etc/passwd'
+pop graphic-context

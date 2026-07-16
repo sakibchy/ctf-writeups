@@ -1,0 +1,4 @@
+<image>
+<read filename="caption:@/flag" pointsize="26" font="/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"/>
+<write filename="info:"/>
+</image>

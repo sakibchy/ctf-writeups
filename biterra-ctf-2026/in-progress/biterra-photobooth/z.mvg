@@ -1,0 +1,5 @@
+push graphic-context
+viewbox 0 0 700 90
+font '/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'
+image over 0,0 700,90 'text:/flag'
+pop graphic-context

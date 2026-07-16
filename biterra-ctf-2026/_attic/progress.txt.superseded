@@ -1,0 +1,24 @@
+# Biterra CTF Progress Summary
+
+## Recovered Flags
+
+| Challenge | Category | Flag | Status |
+|---|---|---|---|
+| Moon Prism Packet Secrets | Forensics/Easy | `bitctf{{m00n_pr15m_p4yl04d}}` | ✅ SOLVED |
+| Orbital Docking Handshake | RE/Easy | `bitctf{{0rb1t4l_d0ck1ng_r0ut1n3}}` | ✅ SOLVED |
+| Samus Stack Smash | Pwn/Easy | `bitctf{{m37r01d_57ack_0v3rrun}}` | ✅ SOLVED |
+| Barbieland Buffer Blowout | Pwn/Medium | `bitctf{{b4rb13_buff3r_b10w0u7}}` | ✅ SOLVED |
+| Aperture Test Chambers (GLaDOS) | Prog/Medium | `bitctf{{gl4d0s_s4ys_y0u_p4ss3d_4ll_ch4mb3rs}}` | ✅ SOLVED |
+| Spider-Verse Broadcast Leak | Crypto/Medium | `bitctf{{sp1d3r_cub3d_br0adca57}}` | ✅ SOLVED |
+| Vault-Tec Overseer Terminal | Web/Medium | `bitctf{{w4r_n3v3r_ch4ng3s_0verseer_t3rm1nal_pwn3d}}` | ✅ SOLVED |
+| Vecna's Memory Palace | Forensics/Hard | `bitctf{{v3cn45_m3m0ry_p4l4c3_br34ch}}` | ✅ SOLVED |
+| RIFFHACK Marketplace A01–A18 | Web/Various | 18 flags (see `/home/sakib/Downloads/biterra/riffhack/FLAGS.txt`) | ✅ ALL SOLVED |
+| One Ring Nonce Collapse | Crypto/Hard | `bitctf{{0n3_r1ng_n0nc3_70_ru13_7h3_curv3}}` | ✅ SOLVED |
+| InGen Systems Archive Breach | Web/Medium | `bitctf{{l1f3_f1nds_4_w4y_CVE_2021_41773}}` | ✅ SOLVED |
+| Severance Overtime Memory Parasite | Forensics/Hard | ❓ | 🔴 IN PROGRESS |
+| Jedi Archive Cube Forgery | Crypto/Hard | ❓ | 🔴 IN PROGRESS |
+
+## Solve Details: One Ring Nonce Collapse
+- **Target:** `http://192.241.166.148:5000`
+- **Private Key Recovered:** `70648604720692985003157201396658791637065376622204489829253907734966380783913`
+- **Forger Script:** `/home/sakib/Downloads/biterra/solve_onering.py`

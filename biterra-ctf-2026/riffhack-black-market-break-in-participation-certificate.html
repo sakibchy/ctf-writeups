@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RIFFHACK: Black Market Break-In Participation Certificate</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --page: #160d10;
+        --sheet: rgba(41, 24, 28, 0.95);
+        --panel: rgba(53, 31, 37, 0.92);
+        --font-share-tech-mono: "Share Tech Mono";
+        --font-body: var(--font-share-tech-mono, "Share Tech Mono"), "Courier New", monospace;
+        --ink: #f8f8f8;
+        --muted: #e4b0ba;
+        --line: rgba(255, 107, 107, 0.18);
+        --strong-line: #c85a7a;
+        --accent: #ff6b6b;
+        --accent-soft: rgba(255, 107, 107, 0.1);
+        --success: #ff9a76;
+        --success-soft: rgba(255, 154, 118, 0.1);
+        --success-medium: rgba(255, 154, 118, 0.22);
+        --success-border: rgba(255, 154, 118, 0.3);
+        --shimmer-success: linear-gradient(45deg, transparent 30%, rgba(255, 154, 118, 0.36) 50%, transparent 70%);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: system-ui, sans-serif;
+        color: var(--ink);
+        background: var(--page);
+        padding: 24px;
+      }
+
+      @keyframes shimmer {
+        0% {
+          transform: translateX(-180%) skewX(-14deg);
+        }
+        100% {
+          transform: translateX(260%) skewX(-14deg);
+        }
+      }
+
+      .certificate {
+        max-width: 920px;
+        margin: 0 auto;
+        background: var(--sheet);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);
+        position: relative;
+      }
+
+      .certificate::before {
+        content: "";
+        position: absolute;
+        inset: 0 0 auto 0;
+        height: 2px;
+        background: linear-gradient(90deg, var(--accent) 0%, #9b70c6 50%, var(--accent) 100%);
+      }
+
+      .header {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 170px;
+        gap: 18px;
+        padding: 28px 28px 20px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .meta-block {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .document-type {
+        color: var(--accent);
+        font-family: var(--font-body, "Share Tech Mono", "Courier New", monospace);
+        line-height: 1.25;
+        font-weight: 500;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        font-size: 15px;
+        margin: 0;
+      }
+
+      .event-title {
+        margin: 0;
+        font-size: clamp(32px, 5vw, 44px);
+        line-height: 1;
+        letter-spacing: -0.03em;
+        font-weight: 700;
+        max-width: 20ch;
+      }
+
+      .event-world {
+        margin: 0;
+        font-size: 15px;
+        line-height: 1.5;
+        color: var(--muted);
+        font-family: ui-monospace, "SFMono-Regular", "SF Mono", Consolas, monospace;
+      }
+
+      .placement-panel {
+        border: 1px solid var(--success-border);
+        border-radius: 6px;
+        background: var(--success-medium);
+        padding: 14px 14px 16px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        min-height: 116px;
+        position: relative;
+        overflow: hidden;
+        isolation: isolate;
+      }
+
+      .placement-panel::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        z-index: 1;
+        background: var(--shimmer-success);
+        animation: shimmer 1.5s ease-in-out infinite;
+      }
+
+      .placement-panel > * {
+        position: relative;
+        z-index: 2;
+      }
+
+      .placement-label {
+        margin: 0;
+        color: var(--success);
+        font-family: var(--font-body, "Share Tech Mono", "Courier New", monospace);
+        line-height: 1.25;
+        font-weight: 500;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        font-size: 13px;
+      }
+
+      .placement-value {
+        margin: 0;
+        font-size: 42px;
+        line-height: 0.92;
+        font-weight: 700;
+        letter-spacing: -0.04em;
+        color: var(--success);
+      }
+
+      .content {
+        padding: 18px 28px 28px;
+      }
+
+      .summary {
+        display: grid;
+        grid-template-columns: minmax(0, 1.6fr) minmax(220px, 1fr);
+        gap: 12px;
+        align-items: stretch;
+      }
+
+      .recipient-card,
+      .status-card {
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        background: var(--panel);
+        padding: 14px 16px;
+        min-height: 96px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      .recipient-card p,
+      .status-card p {
+        margin: 0;
+      }
+
+      .recipient-label,
+      .status-label {
+        color: var(--muted);
+        font-family: var(--font-body, "Share Tech Mono", "Courier New", monospace);
+        line-height: 1.25;
+        font-weight: 500;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        font-size: 13px;
+      }
+
+      .recipient-card p + p,
+      .status-card p + p {
+        margin-top: 6px;
+      }
+
+      .recipient-name {
+        font-size: 26px;
+        line-height: 1.08;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        overflow-wrap: anywhere;
+      }
+
+      .status-card {
+        background: var(--panel);
+        border-color: var(--line);
+      }
+
+      .status-line {
+        color: var(--success);
+        font-size: 15px;
+        font-weight: 600;
+        line-height: 1.35;
+        overflow-wrap: anywhere;
+      }
+
+      .records {
+        margin-top: 12px;
+        position: relative;
+        overflow: hidden;
+        border-radius: 8px;
+        border: 1px solid var(--line);
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+      }
+
+      .records::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        opacity: 0.5;
+        background: linear-gradient(180deg, rgba(184, 136, 212, 0.04), rgba(184, 136, 212, 0.01));
+      }
+
+      .records-table {
+        position: relative;
+        width: 100%;
+        border-collapse: collapse;
+        overflow: hidden;
+      }
+
+      .records-body th,
+      .records-body td {
+        padding: 12px;
+        background: rgba(36, 30, 42, 0.86);
+        font-family: "Share Tech Mono", ui-monospace, monospace;
+        font-size: 14px;
+        color: var(--ink);
+        vertical-align: middle;
+        border-top: 1px solid rgba(160, 100, 200, 0.1);
+      }
+
+      .records-body tr:first-child th,
+      .records-body tr:first-child td {
+        border-top: none;
+      }
+
+      .records-body th {
+        width: 28%;
+        text-align: left;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        font-family: system-ui, sans-serif;
+        font-size: 12px;
+        color: var(--accent);
+        background: rgba(184, 136, 212, 0.08);
+        border-right: 1px solid var(--line);
+      }
+
+      .value-strong {
+        font-size: 15px;
+        font-weight: 700;
+        color: var(--ink);
+      }
+
+      .placement-chip {
+        display: inline-flex;
+        align-items: center;
+        min-height: 28px;
+        padding: 0 10px;
+        border-radius: 6px;
+        border: 1px solid var(--line);
+        font-family: "Share Tech Mono", ui-monospace, monospace;
+        font-size: 13px;
+        font-weight: 700;
+      }
+
+      .placement-chip.success {
+        color: #70b981;
+        border-color: rgba(112, 185, 129, 0.35);
+        background: rgba(112, 185, 129, 0.12);
+      }
+
+      .placement-chip.primary {
+        color: #b888d4;
+        border-color: rgba(184, 136, 212, 0.35);
+        background: rgba(184, 136, 212, 0.12);
+      }
+
+      .placement-chip.warning {
+        color: #ff8c00;
+        border-color: rgba(255, 140, 0, 0.35);
+        background: rgba(255, 140, 0, 0.12);
+      }
+
+      .placement-chip.neutral {
+        color: var(--muted);
+        background: rgba(184, 136, 212, 0.08);
+      }
+
+      .footer {
+        margin-top: 12px;
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        gap: 8px;
+        color: var(--muted);
+        font-size: 13px;
+        font-family: ui-monospace, "SFMono-Regular", "SF Mono", Consolas, monospace;
+        flex-wrap: wrap;
+      }
+
+      .footer-brand {
+        display: inline-flex;
+        align-items: center;
+        line-height: 0;
+      }
+
+      .footer-brand img {
+        display: block;
+        width: 84px;
+        height: auto;
+      }
+
+      @media (max-width: 760px) {
+        body {
+          padding: 12px;
+        }
+
+        .header,
+        .content {
+          padding-left: 18px;
+          padding-right: 18px;
+        }
+
+        .header,
+        .summary {
+          grid-template-columns: 1fr;
+        }
+
+        .footer {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+      }
+
+      @media print {
+        body {
+          padding: 0;
+          background: #fff;
+        }
+
+        .certificate {
+          box-shadow: none;
+          border-radius: 0;
+          border: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="certificate">
+      <section class="header">
+        <div class="meta-block">
+          <p class="document-type">PARTICIPATION_CERTIFICATE</p>
+          <h1 class="event-title">RIFFHACK: Black Market Break-In</h1>
+        </div>
+        <div class="placement-panel">
+          <p class="placement-label">PLACEMENT</p>
+          <p class="placement-value">23th</p>
+        </div>
+      </section>
+
+      <section class="content">
+        <section class="summary">
+          <div class="recipient-card">
+            <p class="recipient-label">ISSUED_TO</p>
+            <p class="recipient-name">Sakib</p>
+          </div>
+          <div class="status-card">
+            <p class="status-label">RESULT_STATUS</p>
+            <p class="status-line">Verified event result</p>
+          </div>
+        </section>
+
+        <section class="records">
+          <table class="records-table">
+            <tbody class="records-body">
+              <tr>
+                <th scope="row">Event</th>
+                <td>RIFFHACK: Black Market Break-In</td>
+              </tr>
+              <tr>
+                <th scope="row">Completed</th>
+                <td>21 June 2026</td>
+              </tr>
+              <tr>
+                <th scope="row">Placement</th>
+                <td><span class="placement-chip neutral">23th</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Personal placement</th>
+                <td>#11/1464</td>
+              </tr>
+              <tr>
+                <th scope="row">Team</th>
+                <td>my_ai_dog</td>
+              </tr>
+              <tr>
+                <th scope="row">Score</th>
+                <td><span class="value-strong">5,225 pts</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Field size</th>
+                <td>N/A</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <div class="footer">
+          <div>Hosted by Biterra.co on</div>
+          <span class="footer-brand" aria-label="Biterra">
+            <img src="https://ctf.biterra.co/logo.png" alt="Biterra" />
+          </span>
+        </div>
+      </section>
+    </main>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon='{"version":"2024.11.0","token":"cf77afbe0efe4abfae0672538e87c3d8","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

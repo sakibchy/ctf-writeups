@@ -1,0 +1,4 @@
+<image>
+<read filename="label:@/flag" font="/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"/>
+<write filename="/tmp/riffhack-uploads/leak_out.png"/>
+</image>

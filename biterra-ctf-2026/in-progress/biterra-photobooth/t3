@@ -1,0 +1,4 @@
+push graphic-context
+viewbox 0 0 200 100
+@/etc/hostname
+pop graphic-context
