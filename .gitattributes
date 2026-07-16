@@ -10,4 +10,6 @@
 *.gz filter=lfs diff=lfs merge=lfs -text
 
 # Reverse engineering binaries (no extension)
-2026/nsuctf/challenges/rev/*/apa_* filter=lfs diff=lfs merge=lfs -text
+2026/cybersec-launchpad/challenges/rev/*/apa_* filter=lfs diff=lfs merge=lfs -text
+2026/cybersec-launchpad/challenges/rev/*/apar_* filter=lfs diff=lfs merge=lfs -text
+
